@@ -287,7 +287,7 @@ const siteConfig: SiteConfig = {
   // de compartilhamento em SVG.
   ogImage: '/og/default.png',
   author: 'Israel Silva dos Reis Pereira',
-  email: 'israelsilvapereirareis@gmail.com',
+  email: 'contato@israelreispereira.com.br',
   address: {
     street: '',
     city: 'Barretos',

@@ -38,6 +38,13 @@ Depois da validação, a aplicação utiliza a API do Resend para enviar a mensa
 
 A chave da API fica armazenada como variável de ambiente e não é exposta ao navegador.
 
+## Roteamento e resposta com domínio próprio
+
+Para receber e responder mensagens utilizando o endereço profissional do domínio sem expor meu e-mail pessoal ao público, configurei duas etapas complementares:
+
+- **Recebimento (Cloudflare Email Routing):** no painel da Cloudflare, todas as mensagens enviadas para o endereço público do domínio são encaminhadas automaticamente para a caixa de entrada pessoal, mantendo o endereço privado oculto.
+- **Resposta (Gmail "Enviar como"):** como o Email Routing atua apenas no recebimento (entrada), configurei no Gmail o recurso de envio como o endereço do domínio, permitindo responder diretamente pela mesma caixa mantendo a identidade profissional.
+
 ## O que aprendi
 
 Essa implementação mostrou como conectar um formulário frontend a um serviço externo de email mantendo as credenciais protegidas no servidor.

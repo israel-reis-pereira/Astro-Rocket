@@ -672,17 +672,52 @@
     },
     "privacy": {
       "title": "Política de privacidade",
-      "description": "Como este site trata mensagens de contato e cookies opcionais.",
-      "intro": "Este site pessoal é mantido por Israel Silva dos Reis Pereira. Esta política explica como as mensagens de contato e o armazenamento opcional são tratados.",
-      "contactHeading": "Contato para solicitações de privacidade",
+      "description": "Como este site trata dados pessoais, formulário de contato, fornecedores e preferências de cookies sob a LGPD.",
+      "intro": "Este site pessoal é mantido e controlado por Israel Silva dos Reis Pereira. Esta política explica de forma transparente como os dados enviados pelo formulário de contato, os registros técnicos e as preferências de cookies são tratados em conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018).",
+      "contactHeading": "Canal do titular para solicitações de privacidade",
       "sections": [
-        { "heading": "Dados coletados e finalidades", "paragraphs": ["Ao usar o formulário de contato, o site recebe o nome, o e-mail, o assunto opcional e a mensagem enviados por você. Esses dados são usados para receber e responder à solicitação. O formulário também inclui um campo oculto antispam; quando preenchido, o envio é tratado como bot e não é encaminhado como mensagem."] },
-        { "heading": "Processamento de e-mail e fornecedores", "paragraphs": ["Mensagens válidas do formulário são enviadas pelo serviço Resend para o endereço de contato configurado no site. A Cloudflare hospeda o site e pode processar dados das requisições para servir as páginas e o formulário. Os sistemas dos fornecedores podem tratar dados conforme seus próprios termos."] },
-        { "heading": "Retenção", "paragraphs": ["Esta política não informa um prazo fixo de retenção. As mensagens podem permanecer na caixa postal destinatária e nos sistemas dos fornecedores conforme as práticas aplicáveis. Use o contato abaixo para solicitar acesso ou exclusão."] },
-        { "heading": "Segurança e compartilhamento", "paragraphs": ["O formulário valida os campos enviados e escapa o conteúdo antes de incluí-lo no e-mail de notificação. Essas medidas não garantem segurança absoluta. Os dados são compartilhados com a Resend para entrega das mensagens e podem ser processados pela Cloudflare para operar o site."] },
-        { "heading": "Cookies e métricas opcionais", "paragraphs": ["A interface de consentimento armazena neste navegador uma escolha versionada no armazenamento local. A funcionalidade necessária permanece ativa; as categorias de análise, marketing e preferências ficam desativadas por padrão. O código oferece suporte a Google Analytics, Google Tag Manager e Umami, mas não confirma que algum deles esteja ativo em produção. Quando configurados no modo estrito, serviços de análise exigem consentimento para análise; o GTM também exige consentimento para marketing. Esta política, por si só, não ativa serviços opcionais."] },
-        { "heading": "Escolhas e direitos", "paragraphs": ["Você pode recusar categorias opcionais, personalizar sua escolha ou reabrir as preferências para alterá-la. Os direitos aplicáveis de proteção de dados podem incluir acesso, correção, exclusão, informação sobre o tratamento e oposição, entre outros previstos em lei. Envie solicitações ao contato abaixo."] },
-        { "heading": "Atualizações", "paragraphs": ["Esta política pode ser atualizada quando o site ou o tratamento de dados mudar. A versão vigente será publicada nesta página."] }
+        {
+          "heading": "1. Dados coletados, finalidades e bases legais",
+          "paragraphs": [
+            "Ao utilizar o formulário de contato, coletamos apenas os dados fornecidos por você: nome, endereço de e-mail, assunto opcional e mensagem. Esses dados são tratados com base no legítimo interesse (art. 7º, IX, da LGPD) exclusivamente para receber, responder e manter o histórico necessário do atendimento, nunca para envio de marketing sem solicitação. O formulário conta com um campo oculto antispam (honeypot) que descarta envios automatizados; por segurança, não envie senhas, documentos pessoais ou dados sensíveis."
+          ]
+        },
+        {
+          "heading": "2. Fluxo de processamento e compartilhamento com operadores",
+          "paragraphs": [
+            "Este site é estático e não mantém banco de dados próprio para armazenar mensagens. Os campos enviados são validados no servidor, sanitizados e transmitidos via API da Resend para o endereço de contato do site, com recebimento via Cloudflare Email Routing e atendimento pelo Gmail. Além disso, a Cloudflare atua na hospedagem, distribuição de conteúdo e segurança do site, podendo registrar logs técnicos de requisição (IP, user-agent e data/hora) com base no legítimo interesse para proteção contra abusos e manutenção da disponibilidade."
+          ]
+        },
+        {
+          "heading": "3. Transferência internacional de dados",
+          "paragraphs": [
+            "Os provedores utilizados na operação do site — Resend (cujos metadados e registros de API são armazenados nos Estados Unidos), Cloudflare e Google — podem processar dados em servidores localizados fora do Brasil. Essas operações seguem os termos contratuais e acordos de processamento de dados (DPAs) de cada fornecedor, em observância ao art. 33 da LGPD."
+          ]
+        },
+        {
+          "heading": "4. Retenção e exclusão",
+          "paragraphs": [
+            "As mensagens recebidas por e-mail são mantidas na caixa de entrada pelo prazo de até 12 meses após o encerramento do atendimento, salvo necessidade de conservação para cumprimento de obrigação legal ou exercício regular de direitos, sendo excluídas definitivamente após esse período. Na plataforma Resend, os metadados e logs de entrega permanecem retidos por até 30 dias conforme a política do serviço, e os logs técnicos da Cloudflare seguem a configuração de segurança da infraestrutura."
+          ]
+        },
+        {
+          "heading": "5. Cookies, armazenamento local e métricas",
+          "paragraphs": [
+            "O banner de consentimento opera em modo estrito e grava apenas a sua escolha de preferências no armazenamento local do navegador (localStorage, sob a chave 'cookie-consent'), para respeitar sua decisão em visitas futuras. As categorias de análise, marketing e preferências permanecem desativadas por padrão, e ferramentas externas de analytics (Google Analytics, Google Tag Manager ou Umami) estão desligadas em produção; caso venham a ser habilitadas no futuro, só serão carregadas após o seu consentimento prévio (art. 7º, I, da LGPD)."
+          ]
+        },
+        {
+          "heading": "6. Direitos do titular e contato com a ANPD",
+          "paragraphs": [
+            "Você pode recusar categorias opcionais ou alterar sua escolha de cookies a qualquer momento. Nos termos da LGPD, também pode solicitar confirmação da existência de tratamento, acesso, correção, anonimização, bloqueio, eliminação de dados, informação sobre compartilhamento e revogação de consentimento pelo e-mail abaixo, além de poder peticionar diretamente à Autoridade Nacional de Proteção de Dados (ANPD)."
+          ]
+        },
+        {
+          "heading": "7. Atualizações desta política",
+          "paragraphs": [
+            "Esta política pode ser atualizada sempre que houver alterações no funcionamento do site ou nos fornecedores utilizados. Última atualização: dezembro de 2026."
+          ]
+        }
       ]
     },
     "home": {

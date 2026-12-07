@@ -21,7 +21,7 @@ import { Hero } from '@/components/hero';
 import TypingEffect from '@/components/ui/TypingEffect.astro';
 import TechStack from '@/components/landing/TechStack.astro';
 import LetterGlitchBand from '@/components/patterns/LetterGlitchBand.astro';
-import { t, tData, defaultLocale } from '@/i18n';
+import { t, tData, defaultLocale, localizedPagePath } from '@/i18n';
 
 interface Props {
   /** Locale whose copy this page renders. Defaults to the site default. */
@@ -50,6 +50,8 @@ interface TitleText {
 const { locale = defaultLocale } = Astro.props;
 
 const GITHUB_URL = 'https://github.com/israel-reis-pereira/';
+// Gera o caminho localizado da página de projetos (ex.: /projetos ou /en/projects)
+const projectsHref = localizedPagePath('projects', locale);
 
 const hero = tData<{
   badge: string;
@@ -297,7 +299,7 @@ const cta = tData<{ badge: string; heading: string; description: string; button:
       <p class="text-lg text-foreground-muted mb-8 text-balance">
         {cta.description}
       </p>
-      <Button size="lg" href={GITHUB_URL} target="_blank" rel="noopener noreferrer" class="cta-btn-brand">
+      <Button size="lg" href={projectsHref} class="cta-btn-brand">
         {cta.button}
         <Icon name="arrow-right" size="sm" />
       </Button>
@@ -311,7 +313,7 @@ const cta = tData<{ badge: string; heading: string; description: string; button:
       <p class="text-lg text-foreground-muted mb-8 text-balance">
         {cta.description}
       </p>
-      <Button size="lg" href="projetos/" class="hero-btn-brand">
+      <Button size="lg" href={projectsHref} class="hero-btn-brand">
         {cta.button}
         <Icon name="arrow-right" size="sm" />
       </Button>

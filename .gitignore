@@ -50,3 +50,6 @@ coverage/
 
 # npm lockfile (pnpm only)
 package-lock.json
+
+# Projetos e arquivos em desenvolvimento locais (fora do repositório Astro-Rocket)
+projeto_em_desenvolvimento/

@@ -24,7 +24,15 @@ export default [
     },
   },
   {
-    ignores: ['dist/', 'node_modules/', '.astro/', '.vercel/', '.netlify/', 'public/pagefind/'],
+    ignores: [
+      'dist/',
+      'node_modules/',
+      '.astro/',
+      '.vercel/',
+      '.netlify/',
+      'public/pagefind/',
+      'projeto_em_desenvolvimento/',
+    ],
   },
   {
     rules: {

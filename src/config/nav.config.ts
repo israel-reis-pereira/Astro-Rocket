@@ -143,7 +143,7 @@ export const footerLinkGroups: FooterLinkGroupConfig[] = [
     links: [
       { label: 'FAQ', href: '/sobre#faq', locales: { en: { href: '/about#faq' } } },
       { label: 'Privacidade', href: '/privacidade', labelKey: 'footer.groups.privacy', locales: { en: { href: '/privacy' },} },
-      { label: 'E-mail', href: 'mailto:israelsilvapereirareis@gmail.com' },
+      { label: 'E-mail', href: 'mailto:contato@israelreispereira.com.br' },
       { label: 'GitHub', href: 'https://github.com/israel-reis-pereira', external: true },
       { label: 'LinkedIn', href: 'https://www.linkedin.com/in/israel-silva-dos-reis-pereira', external: true, },
       { label: 'WhatsApp', href: 'https://wa.me/5517991489178', external: true, },

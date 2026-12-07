@@ -1,23 +1,23 @@
 ---
-title: "How I configured my portfolio's contact form"
-description: "Implementation of a contact form with Astro, validation, and email delivery using Resend."
+title: "How I Set Up My Portfolio Contact Form"
+description: "Implementation of a contact form using Astro, validation, and email delivery through Resend."
 publishedAt: 2026-10-04
 author: "Israel Reis Pereira"
 tags: ["astro", "resend", "email", "web"]
 featured: false
 locale: en
-uid: "contact-form-resend"
-svgSlug: "contact-form"
+uid: "formulario-contato-resend"
+svgSlug: "formulario-contato"
 imageAlt: "Contact form connected to an email service"
 ---
 
-# How I configured the contact form
+# How I Set Up the Contact Form
 
-While developing my portfolio, I implemented a contact form to allow visitors to send messages directly to my email.
+During the development of my portfolio, I implemented a contact form to allow visitors to send messages directly to my email.
 
-## Technologies used
+## Technologies Used
 
-The implementation uses Astro for the API endpoint and Resend to handle the message delivery.
+The implementation uses Astro for the API endpoint and Resend to handle message delivery.
 
 ## Validation
 
@@ -32,16 +32,23 @@ The fields include:
 
 A honeypot field was also used to help filter out automated submissions.
 
-## Email delivery
+## Sending the Email
 
 After validation, the application uses the Resend API to send the message.
 
-The API key is stored as an environment variable and is not exposed to the browser.
+The API key is stored as an environment variable and is never exposed to the browser.
 
-## What I learned
+## Routing and Replying with a Custom Domain
 
-This implementation demonstrated how to connect a frontend form to an external email service while keeping the credentials protected on the server.
+To receive and reply to messages using my custom domain's professional address without exposing my personal email to the public, I configured two complementary steps:
+
+- **Receiving (Cloudflare Email Routing):** in the Cloudflare dashboard, all messages sent to the public domain address are automatically forwarded to my personal inbox, keeping the private address hidden.
+- **Replying (Gmail "Send mail as"):** since Email Routing only handles incoming messages, I configured Gmail's "Send mail as" feature with the custom domain address, allowing me to reply directly from the same inbox while maintaining a professional identity.
+
+## What I Learned
+
+This implementation showed how to connect a frontend form to an external email service while keeping credentials protected on the server.
 
 ## Conclusion
 
-The form now allows receiving messages directly through the website without the need to set up a dedicated email server.
+The form now allows receiving messages directly through the website without having to implement a dedicated email server.

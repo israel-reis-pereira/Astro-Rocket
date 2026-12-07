@@ -263,7 +263,7 @@
   "pages": {
     "about": {
       "meta": {
-        "title": "About — Israel Reis Pereira",
+        "title": "About",
         "description": "Meet Israel Reis Pereira, Information Systems student and developer in training, his projects, interests, and journey in technology."
       },
       "hero": {
@@ -452,7 +452,7 @@
     },
     "services": {
       "meta": {
-        "title": "Services — Web Development and Technology",
+        "title": "Services",
         "description": "Web development, website creation, and digital solutions focused on organization, performance, maintenance, and continuous evolution."
       },
       "includedLabel": "What I do",
@@ -652,7 +652,7 @@
     },
     "contact": {
       "meta": {
-        "title": "Contact — Israel Reis Pereira",
+        "title": "Contact",
         "description": "Get in touch to talk about projects, web development, technology, or opportunities."
       },
       "hero": {
@@ -671,22 +671,57 @@
     },
     "privacy": {
       "title": "Privacy policy",
-      "description": "How this website handles contact messages and optional cookies.",
-      "intro": "This personal website is maintained by Israel Silva dos Reis Pereira. It explains how contact messages and optional storage are handled.",
+      "description": "How this website handles personal data, contact messages, providers, and cookie preferences under LGPD.",
+      "intro": "This personal website is maintained and controlled by Israel Silva dos Reis Pereira. This policy transparently explains how contact form submissions, technical logs, and cookie preferences are handled in accordance with the Brazilian General Data Protection Law (LGPD — Law No. 13.709/2018).",
       "contactHeading": "Contact for privacy requests",
       "sections": [
-        { "heading": "Information collected and purposes", "paragraphs": ["When you use the contact form, the site receives the name, email address, optional subject, and message you submit. These details are used to receive and respond to your inquiry. The form also includes a hidden anti-spam field; a filled field is treated as a bot submission and is not sent as a message."] },
-        { "heading": "Email processing and providers", "paragraphs": ["Valid contact messages are sent through Resend to the contact address configured for the site. Cloudflare hosts the site and may process request data to serve its pages and contact form. Provider systems may handle data under their own terms."] },
-        { "heading": "Retention", "paragraphs": ["No fixed retention period is stated here. Messages may remain in the recipient's mailbox and in provider systems under their applicable practices. Contact the address below to request access or deletion."] },
-        { "heading": "Security and sharing", "paragraphs": ["The form validates submitted fields and escapes user content before including it in a notification email. These measures do not guarantee absolute security. Data is shared with Resend to deliver messages and may be processed by Cloudflare to operate the site."] },
-        { "heading": "Cookies and optional measurement", "paragraphs": ["The consent interface stores a versioned choice in this browser's local storage. Necessary functionality remains enabled; analytics, marketing, and preference categories are off by default. The code supports Google Analytics, Google Tag Manager, and Umami, but does not confirm that any is active in production. When configured in strict mode, analytics services require analytics consent; GTM also requires marketing consent. No optional service is enabled by this notice alone."] },
-        { "heading": "Your choices and rights", "paragraphs": ["You can refuse optional categories, customize them, or reopen the preferences control to change your choice. Applicable data-protection rights may include access, correction, deletion, information about processing, and objection or other rights provided by law. Send a request to the contact address below."] },
-        { "heading": "Updates", "paragraphs": ["This notice may be updated when the site or its data handling changes. The current version is published on this page."] }
+        {
+          "heading": "1. Data collected, purposes, and legal bases",
+          "paragraphs": [
+            "When you use the contact form, we collect only the information you provide: your name, email address, optional subject, and message. These details are processed on the basis of legitimate interest (Art. 7, IX of LGPD) solely to receive, reply to, and maintain the necessary record of your inquiry, never for unsolicited marketing. The form includes a hidden anti-spam field (honeypot) that discards automated submissions; for your security, please do not include passwords, personal documents, or sensitive data."
+          ]
+        },
+        {
+          "heading": "2. Processing flow and sharing with service providers",
+          "paragraphs": [
+            "This is a static website and does not maintain its own database to store contact messages. Validated and sanitized submissions are transmitted via the Resend API to the site's contact address, with inbound routing via Cloudflare Email Routing and replies handled through Gmail. In addition, Cloudflare provides hosting, content delivery, and security, and may process technical request logs (IP address, user-agent, and timestamps) based on legitimate interest to prevent abuse and ensure availability."
+          ]
+        },
+        {
+          "heading": "3. International data transfers",
+          "paragraphs": [
+            "The providers operating this website — Resend (whose metadata and API logs are stored in the United States), Cloudflare, and Google — may process data on servers located outside Brazil. These transfers follow each provider's contractual terms and Data Processing Agreements (DPAs) in compliance with Art. 33 of LGPD."
+          ]
+        },
+        {
+          "heading": "4. Retention and deletion",
+          "paragraphs": [
+            "Contact messages received by email are kept in the inbox for up to 12 months after the inquiry is concluded, unless retention is required to comply with a legal obligation or for the regular exercise of rights, and are permanently deleted afterward. Within Resend, delivery metadata and logs are retained for up to 30 days under the provider's policy, while Cloudflare edge security logs follow the infrastructure retention settings."
+          ]
+        },
+        {
+          "heading": "5. Cookies, local storage, and analytics",
+          "paragraphs": [
+            "The consent banner operates in strict mode and stores only your preference choice in your browser's local storage (under the 'cookie-consent' key) to honor your decision on future visits. Analytics, marketing, and preference categories remain disabled by default, and external analytics tools (Google Analytics, Google Tag Manager, or Umami) are currently turned off in production; if enabled in the future, they will only load after your prior consent (Art. 7, I of LGPD)."
+          ]
+        },
+        {
+          "heading": "6. Data subject rights and ANPD",
+          "paragraphs": [
+            "You may decline optional categories or update your cookie preferences at any time. Under LGPD, you may also request confirmation of processing, access, correction, anonymization, blocking, deletion of data, information about sharing, and revocation of consent via the email address below, and you have the right to file a petition with the Brazilian National Data Protection Authority (ANPD)."
+          ]
+        },
+        {
+          "heading": "7. Updates to this policy",
+          "paragraphs": [
+            "This policy may be updated whenever the website's operation or service providers change. Last updated: December 2026."
+          ]
+        }
       ]
     },
     "home": {
       "meta": {
-        "title": "Israel Reis Pereira — Information Systems and Development",
+        "title": "Home",
         "description": "Personal website of Israel Reis Pereira, Information Systems student and developer in training. Projects, technology, learning, and journey."
       },
       "hero": {

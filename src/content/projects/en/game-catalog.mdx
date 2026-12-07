@@ -1,8 +1,7 @@
 ---
 title: "Game Catalog"
 locale: en
-description: "A project started during a technical course and used as a continuous lab to study PHP, MySQL, OOP, data modeling, security, and refactoring."
-url: "https://catalogo-jogo.freehosting.dev/"
+description: "Project started during technical school and used as a continuous lab to study PHP, MySQL, OOP, data modeling, security, and refactoring."
 repo: "https://github.com/israel-reis-pereira/catalogo-jogo"
 tags: ["PHP", "MySQL", "PDO", "OOP", "Security"]
 featured: true
@@ -12,63 +11,63 @@ role: "Developer"
 services: ["Web development", "Database", "Refactoring"]
 meta: ["Academic project", "PHP + MySQL", "Prepared Statements", "OOP"]
 icon: "database"
-imageAlt: "Game Catalog — a PHP and MySQL application used as a development and refactoring lab."
+imageAlt: "Game Catalog — PHP and MySQL application used as a development and refactoring lab."
 ---
 
-## What it is
+## What It Is
 
-The **Game Catalog** started as a project developed during the Systems Development Technical course at ETEC Barretos.
+**Game Catalog** started as an assignment developed during the Technical Course in Systems Development at ETEC Barretos.
 
-Over time, it stopped being just an academic assignment and began serving as a continuous study lab during my Information Systems bachelor's degree.
+Over time, the project grew beyond an academic assignment and became a continuous study lab during my Information Systems degree.
 
-The core idea is to evolve the system gradually while applying software programming, database, security, and code organization concepts.
+The idea is to gradually evolve the system while applying concepts of programming, databases, security, and code organization.
 
-## Current features
+## Current Features
 
 The project includes:
 
 - dynamic game listing;
 - individual details page;
 - navigation using identifiers;
-- relationships among games, genres, and platforms;
+- relationships between games, genres, and platforms;
 - separation between cover image and gallery.
 
 ## Database
 
-During the project's evolution, the data modeling was revised to better represent the relationships between data points.
+As the project evolved, the data modeling was revised to better represent relationships between entities.
 
-Among the changes are:
+Changes include:
 
 - creation of the `Genre` entity;
 - normalization of the genres table;
 - many-to-many relationship between games and platforms;
-- data organization structured to allow future expansions of the catalog.
+- structuring data to allow future catalog expansion.
 
 ## Object-Oriented Programming
 
-The project was also used to practice OOP principles.
+The project was also used to practice OOP.
 
-The `Genre` class was created alongside its integration with the `Game` entity, resulting in improvements to encapsulation and the organization of responsibilities.
+I created the `Genre` class and integrated it with the `Game` entity, alongside improvements in encapsulation and responsibility organization.
 
 ## Security
 
-A major part of the development was fixing common web application vulnerabilities.
+An important part of the project's evolution was fixing common web application vulnerabilities.
 
-The following were applied:
+Implemented measures:
 
 - Prepared Statements with PDO;
-- protection against SQL Injection;
-- validation of parameters received through the URL;
+- SQL Injection protection;
+- validation of URL parameters;
 - casting identifiers to integers;
 - basic exception handling;
-- `htmlspecialchars()` on HTML output;
-- isolation of database credentials within a configuration file.
+- `htmlspecialchars()` for HTML output;
+- isolation of database credentials in a configuration file.
 
-## What I am studying
+## What I'm Studying
 
-This project allows me to observe how a relatively simple application can evolve without needing to be completely rebuilt from scratch with every single change.
+This project allows me to observe how a relatively simple application can evolve without needing a complete rewrite for every change.
 
-The main areas of study involved are:
+The main topics studied include:
 
 - relational modeling;
 - OOP;
@@ -77,30 +76,28 @@ The main areas of study involved are:
 - separation of concerns;
 - PHP application architecture.
 
-## Next possibilities
+## Next Possibilities
 
-The current roadmap includes, among other options:
+The current roadmap includes, among other possibilities:
 
 - Foreign Keys;
 - indexes;
 - normalization review;
-- reducing redundant database connections;
-- Repository/DAO pattern;
-- full CRUD implementation;
+- reducing repeated database connections;
+- Repository/DAO;
+- full CRUD;
 - search system;
 - authentication;
-- potential refactoring to MVC.
+- possible refactoring to MVC.
 
-These items are treated as future development milestones, not as currently implemented features.
+These items are treated as future steps, not as currently implemented features.
 
-## What I learned
+## What I Learned
 
-The project demonstrated in practice that security and organization can be significantly improved without making a learning application unnecessarily complex.
+The project demonstrated in practice that security and organization can be improved without turning an educational application into something unnecessarily complex.
 
-It also helped me realize how decisions made at the very beginning of a project can restrict its architectural evolution later on.
+It also highlighted how early architectural decisions can limit a project's evolution later on.
 
-## Code and demo
+## Code and Demo
 
 [View repository on GitHub](https://github.com/israel-reis-pereira/catalogo-jogo)
-
-[View live project](https://catalogo-jogo.freehosting.dev/)

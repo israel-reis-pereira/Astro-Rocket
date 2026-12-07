@@ -1,0 +1,3 @@
+# Cabeçalhos HTTP customizados para ativos estáticos servidos pelo Cloudflare Workers Assets
+/llms.txt
+  Content-Type: text/plain; charset=utf-8

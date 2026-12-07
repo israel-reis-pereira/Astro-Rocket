@@ -77,7 +77,7 @@ describe('POST /api/contact', () => {
     expect(send).toHaveBeenCalledWith(
       expect.objectContaining({
         from: 'Contact Form <contato@israelreispereira.com.br>',
-        to: 'israelsilvapereirareis@gmail.com',
+        to: 'contato@israelreispereira.com.br',
         replyTo: 'ada@example.com',
         subject: '[Israel Reis Pereira] A greeting',
         html: expect.stringContaining(
