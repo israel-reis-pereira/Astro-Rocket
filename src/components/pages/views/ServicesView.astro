@@ -16,7 +16,7 @@ import ProofTile from '@/components/ui/data-display/ProofTile/ProofTile.astro';
 import Button from '@/components/ui/form/Button/Button.astro';
 import { Hero } from '@/components/hero';
 import LetterGlitchBand from '@/components/patterns/LetterGlitchBand.astro';
-import { t, tData, defaultLocale, localizedPath } from '@/i18n';
+import { t, tData, defaultLocale, localizedPagePath } from '@/i18n';
 
 interface Props {
   /** Locale whose copy this page renders. Defaults to the site default. */
@@ -68,8 +68,8 @@ const cta = tData<{ badge: string; heading: string; description: string; primary
   locale
 )!;
 
-const contactUrl = localizedPath('/contato', locale);
-const aboutUrl = localizedPath('/sobre', locale);
+const contactUrl = localizedPagePath('contact', locale);
+const aboutUrl = localizedPagePath('about', locale);
 ---
 <PageLayout
   title={t('pages.services.meta.title', locale)}

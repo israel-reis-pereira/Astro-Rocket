@@ -16,7 +16,7 @@ import LetterGlitchBand from '@/components/patterns/LetterGlitchBand.astro';
 import ProjectCard from '@/components/projects/ProjectCard.astro';
 import ProjectTagList from '@/components/projects/ProjectTagList.astro';
 import Pagination from '@/components/blog/Pagination.astro';
-import { t, defaultLocale, localizedPath } from '@/i18n';
+import { t, defaultLocale, localizedPagePath } from '@/i18n';
 import {
   collectTopProjectTags,
   getProjectsBaseUrl,
@@ -44,8 +44,8 @@ const pageProjects = projects.slice(start, start + PROJECTS_PER_PAGE);
 const topTags = collectTopProjectTags(projects, PROJECT_TAG_CLOUD_LIMIT);
 
 const projectsHref = getProjectsBaseUrl(locale);
-const contactUrl = localizedPath('/contato', locale);
-const aboutUrl = localizedPath('/sobre', locale);
+const contactUrl = localizedPagePath('contact', locale);
+const aboutUrl = localizedPagePath('about', locale);
 ---
 
 <PageLayout
