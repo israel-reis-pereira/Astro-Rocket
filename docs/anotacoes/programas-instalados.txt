@@ -1,0 +1,155 @@
+﻿Nome                                                               ID                                                                                   Vers├úo              Dispon├¡vel    Origem
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Android Studio                                                     ARP\Machine\X64\Android Studio                                                       2025.3                            
+AV1 Video Extension                                                MSIX\Microsoft.AV1VideoExtension_2.0.35.0_x64__8wekyb3d8bbwe                         2.0.35.0                          
+Calculadora Windows                                                MSIX\Microsoft.WindowsCalculator_11.2607.0.0_x64__8wekyb3d8bbwe                      11.2607.0.0                       
+Captura e Esbo├ºo                                                   MSIX\Microsoft.ScreenSketch_10.2008.3001.0_x64__8wekyb3d8bbwe                        10.2008.3001.0                    
+Claude Code                                                        Anthropic.ClaudeCode                                                                 2.1.330             2.1.332       winget
+Cloudflare One Client                                              Cloudflare.Warp                                                                      26.6.850.0          26.9.3927.0   winget
+CodeBlocks                                                         ARP\User\X64\CodeBlocks                                                              25.03                             
+Copilot                                                            ARP\Machine\X86\Microsoft Copilot                                                    158.0.4370.33                     
+Copilot                                                            Microsoft.365Copilot                                                                 158.0.4370.33                     winget
+Cursor (User)                                                      Anysphere.Cursor                                                                     3.25.9              3.32.10       winget
+C├ómera do Windows                                                  MSIX\Microsoft.WindowsCamera_2026.2608.1.0_x64__8wekyb3d8bbwe                        2026.2608.1.0                     
+Dicas da Microsoft                                                 MSIX\Microsoft.Getstarted_10.2312.1.0_x64__8wekyb3d8bbwe                             10.2312.1.0                       
+Docker Desktop                                                     Docker.DockerDesktop                                                                 4.82.0              4.100.1       winget
+Eclipse Temurin JDK with Hotspot 17.0.18+8 (x64)                   ARP\Machine\X64\{B0983F5B-FBBC-4216-9718-63895692207C}                               17.0.18.8                         
+Email e Calend├írio                                                 MSIX\microsoft.windowscommunicationsapps_16005.14326.22342.0_x64__8wekyb3d8bbwe      16005.14326.22342.0               
+Extens├úo da Imagem HEIF                                            MSIX\Microsoft.HEIFImageExtension_1.2.65.0_x64__8wekyb3d8bbwe                        1.2.65.0                          
+Extens├úo de Imagem WebP                                            MSIX\Microsoft.WebpImageExtension_1.2.31.0_x64__8wekyb3d8bbwe                        1.2.31.0                          
+Extens├Áes de M├¡dia da Web                                          MSIX\Microsoft.WebMediaExtensions_1.2.42.0_x64__8wekyb3d8bbwe                        1.2.42.0                          
+Extens├Áes de V├¡deo VP9                                             MSIX\Microsoft.VP9VideoExtensions_1.2.20.0_x64__8wekyb3d8bbwe                        1.2.20.0                          
+Filmes e TV                                                        MSIX\Microsoft.ZuneVideo_10.26091.10011.0_x64__8wekyb3d8bbwe                         10.26091.10011.0                  
+Fotos Microsoft                                                    MSIX\Microsoft.Windows.Photos_2026.11090.22001.0_x64__8wekyb3d8bbwe                  2026.11090.22001.0                
+Game Bar                                                           MSIX\Microsoft.XboxGamingOverlay_7.326.11042.0_x64__8wekyb3d8bbwe                    7.326.11042.0                     
+GameMaker-LTS2026                                                  ARP\User\X64\GameMakerStudio2-LTS2026                                                2026.0.0.16                       
+GIMP 3.2.0                                                         ARP\User\X64\GIMP-3_is1                                                              3.2.0.0                           
+Git                                                                Git.Git                                                                              2.55.0.3            2.56.1        winget
+Google Chrome                                                      ARP\User\X64\Google Chrome                                                           158.0.8127.37                     
+Google Cloud SDK                                                   Google.CloudSDK                                                                      Unknown             594.0.1       winget
+Gravador de Voz do Windows                                         MSIX\Microsoft.WindowsSoundRecorder_10.2103.28.0_x64__8wekyb3d8bbwe                  10.2103.28.0                      
+Host de Experi├¬ncia entre Dispositivos                             MSIX\MicrosoftWindows.CrossDevice_0.25072.59.0_x64__cw5n1h2txyewy                    0.25072.59.0                      
+Host de Experi├¬ncia na Store                                       MSIX\Microsoft.StorePurchaseApp_22609.1401.1.0_x64__8wekyb3d8bbwe                    22609.1401.1.0                    
+IIS 10.0 Express                                                   ARP\Machine\X64\{C21221FC-C5DD-488F-AA88-9C936DB25907}                               10.0.11304                        
+Instalador de Aplicativo                                           Microsoft.AppInstaller                                                               1.29.380.0                        winget
+Intel(R) Processor Graphics                                        ARP\Machine\X86\{F0E3AD40-2BBD-4360-9C76-B9AC9A5886EA}                               20.19.15.4531                     
+IntelliJ IDEA 2026.1.4                                             JetBrains.IntelliJIDEA                                                               2026.1.4            2026.3.0.1    winget
+Local AI Manager for Microsoft 365                                 MSIX\aimgr_0.20.62.0_x64__8wekyb3d8bbwe                                              0.20.62.0                         
+Microsoft .Net Native Framework Package 1.7                        MSIX\Microsoft.NET.Native.Framework.1.7_1.7.27413.0_x64__8wekyb3d8bbwe               1.7.27413.0                       
+Microsoft .Net Native Framework Package 1.7                        MSIX\Microsoft.NET.Native.Framework.1.7_1.7.27413.0_x86__8wekyb3d8bbwe               1.7.27413.0                       
+Microsoft .Net Native Framework Package 2.2                        MSIX\Microsoft.NET.Native.Framework.2.2_2.2.29512.0_x64__8wekyb3d8bbwe               2.2.29512.0                       
+Microsoft .Net Native Framework Package 2.2                        MSIX\Microsoft.NET.Native.Framework.2.2_2.2.29512.0_x86__8wekyb3d8bbwe               2.2.29512.0                       
+Microsoft .Net Native Runtime Package 1.7                          MSIX\Microsoft.NET.Native.Runtime.1.7_1.7.27422.0_x64__8wekyb3d8bbwe                 1.7.27422.0                       
+Microsoft .Net Native Runtime Package 1.7                          MSIX\Microsoft.NET.Native.Runtime.1.7_1.7.27422.0_x86__8wekyb3d8bbwe                 1.7.27422.0                       
+Microsoft .Net Native Runtime Package 2.2                          Microsoft.DotNet.Native.Runtime                                                      2.2.28604.0                       winget
+Microsoft .Net Native Runtime Package 2.2                          Microsoft.DotNet.Native.Runtime                                                      2.2.28604.0                       winget
+Microsoft .NET SDK 10.0.302 (x64) from Visual Studio               ARP\Machine\X64\{E4494184-E365-4FA9-B556-6020AF82F901}                               40.11.44881                       
+Microsoft .NET SDK 8.0.423 (x64)                                   Microsoft.DotNet.SDK.8                                                               8.0.423             8.0.428       winget
+Microsoft 365 Apps para Grandes Empresas - pt-br                   ARP\Machine\X64\O365ProPlusRetail - pt-br                                            16.0.20326.20318                  
+Microsoft Bing                                                     MSIX\Microsoft.BingSearch_1.2.162.0_x64__8wekyb3d8bbwe                               1.2.162.0                         
+Microsoft Clipchamp                                                MSIX\Clipchamp.Clipchamp_4.7.10220.0_x64__yxz26nhyzhsrt                              4.7.10220.0                       
+Microsoft Edge                                                     Microsoft.Edge                                                                       158.0.4370.33                     winget
+Microsoft Edge                                                     MSIX\Microsoft.MicrosoftEdge.Stable_152.0.4191.53_neutral__8wekyb3d8bbwe             152.0.4191.53                     
+Microsoft Engagement Framework                                     MSIX\Microsoft.Services.Store.Engagement_10.0.23012.0_x64__8wekyb3d8bbwe             10.0.23012.0                      
+Microsoft Engagement Framework                                     MSIX\Microsoft.Services.Store.Engagement_10.0.23012.0_x86__8wekyb3d8bbwe             10.0.23012.0                      
+Microsoft ODBC Driver 17 for SQL Server                            Microsoft.msodbcsql.17                                                               17.11.1.1                         winget
+Microsoft OneDrive                                                 Microsoft.OneDrive                                                                   26.212.1029.0006                  winget
+Microsoft Pay                                                      MSIX\Microsoft.Wallet_2.4.18324.0_x64__8wekyb3d8bbwe                                 2.4.18324.0                       
+Microsoft SQL Server 2025 LocalDB                                  ARP\Machine\X64\{E9279A3D-A613-4CA7-8B09-A6C4C5C5AB5A}                               17.0.4025.3                       
+Microsoft Store                                                    MSIX\Microsoft.WindowsStore_22610.1401.10.0_x64__8wekyb3d8bbwe                       22610.1401.10.0                   
+Microsoft System CLR Types para SQL Server 2019                    ARP\Machine\X64\{603A69EA-0AB6-4AED-8C26-9A09F90525CF}                               15.0.2000.5                       
+Microsoft Teams                                                    Microsoft.Teams                                                                      26304.1207.5384.858               winget
+Microsoft Teams Meeting Add-in for Microsoft Office                ARP\Machine\X64\{A7AB73A3-CB10-4AA5-9D38-6AEFFBDE4C91}                               1.26.31901                        
+Microsoft To Do                                                    MSIX\Microsoft.Todos_2.179.8901.0_x64__8wekyb3d8bbwe                                 2.179.8901.0                      
+Microsoft Update Health Tools                                      ARP\Machine\X64\{1FC1A6C2-576E-489A-9B4A-92D21F542136}                               3.74.0.0                          
+Microsoft Visual C++ 2012 Redistributable (x64) - 11.0.61030       Microsoft.VCRedist.2012.x64                                                          11.0.61030.0                      winget
+Microsoft Visual C++ 2012 UWP Desktop Runtime Package              MSIX\Microsoft.VCLibs.110.00.UWPDesktop_11.0.61135.0_x64__8wekyb3d8bbwe              11.0.61135.0                      
+Microsoft Visual C++ 2012 UWP Desktop Runtime Package              MSIX\Microsoft.VCLibs.110.00.UWPDesktop_11.0.61135.0_x86__8wekyb3d8bbwe              11.0.61135.0                      
+Microsoft Visual C++ 2013 UWP Desktop Runtime Package              MSIX\Microsoft.VCLibs.120.00.UWPDesktop_12.0.40653.0_x64__8wekyb3d8bbwe              12.0.40653.0                      
+Microsoft Visual C++ 2013 UWP Desktop Runtime Package              MSIX\Microsoft.VCLibs.120.00.UWPDesktop_12.0.40653.0_x86__8wekyb3d8bbwe              12.0.40653.0                      
+Microsoft Visual C++ 2015 UWP Desktop Runtime Package              Microsoft.VCLibs.Desktop.14                                                          14.0.33728.0                      winget
+Microsoft Visual C++ 2015 UWP Desktop Runtime Package              Microsoft.VCLibs.Desktop.14                                                          14.0.33728.0                      winget
+Microsoft Visual C++ 2015 UWP Runtime Package                      Microsoft.VCLibs.14                                                                  14.0.33519.0                      winget
+Microsoft Visual C++ 2015 UWP Runtime Package                      Microsoft.VCLibs.14                                                                  14.0.33519.0                      winget
+Microsoft Visual C++ 2015 UWP Runtime Package                      Microsoft.VCLibs.14                                                                  14.0.27323.0                      winget
+Microsoft Visual C++ 2015-2022 Redistributable (x64) - 14.51.36231 Microsoft.VCRedist.2015+.x64                                                         14.51.36231.0                     winget
+Microsoft Visual C++ v14 Redistributable (x64) - 14.51.36247       Microsoft.VCRedist.2015+.x64                                                         14.51.36247.0       14.52.37029.0 winget
+Microsoft Visual C++ v14 Redistributable (x86) - 14.51.36247       Microsoft.VCRedist.2015+.x86                                                         14.51.36247.0       14.52.37029.0 winget
+Microsoft Visual Studio Code (User)                                Microsoft.VisualStudioCode                                                           1.148.0                           winget
+Microsoft Visual Studio Installer                                  ARP\Machine\X64\{6F320B93-EE3C-4826-85E0-ADF79F8D4C61}                               4.9.50.62957                      
+Microsoft Web Deploy 4.0                                           Microsoft.WebDeploy                                                                  10.0.9419                         winget
+Microsoft.Office.ActionsServer                                     MSIX\Microsoft.Office.ActionsServer_16.0.20430.20146_neutral__8wekyb3d8bbwe          16.0.20430.20146                  
+Microsoft.UI.Xaml.2.0                                              MSIX\Microsoft.UI.Xaml.2.0_2.1810.18004.0_x64__8wekyb3d8bbwe                         2.1810.18004.0                    
+Microsoft.UI.Xaml.2.0                                              MSIX\Microsoft.UI.Xaml.2.0_2.1810.18004.0_x86__8wekyb3d8bbwe                         2.1810.18004.0                    
+Microsoft.UI.Xaml.2.3                                              MSIX\Microsoft.UI.Xaml.2.3_2.32002.13001.0_x64__8wekyb3d8bbwe                        2.32002.13001.0                   
+Microsoft.UI.Xaml.2.3                                              MSIX\Microsoft.UI.Xaml.2.3_2.32002.13001.0_x86__8wekyb3d8bbwe                        2.32002.13001.0                   
+Microsoft.UI.Xaml.2.4                                              MSIX\Microsoft.UI.Xaml.2.4_2.42007.9001.0_x64__8wekyb3d8bbwe                         2.42007.9001.0                    
+Microsoft.UI.Xaml.2.4                                              MSIX\Microsoft.UI.Xaml.2.4_2.42007.9001.0_x86__8wekyb3d8bbwe                         2.42007.9001.0                    
+Microsoft.UI.Xaml.2.7                                              Microsoft.UI.Xaml.2.7                                                                7.2409.9001.0                     winget
+Microsoft.UI.Xaml.2.7                                              Microsoft.UI.Xaml.2.7                                                                7.2409.9001.0                     winget
+Microsoft.UI.Xaml.2.8                                              Microsoft.UI.Xaml.2.8                                                                8.2501.31001.0                    winget
+Microsoft.UI.Xaml.2.8                                              Microsoft.UI.Xaml.2.8                                                                8.2501.31001.0                    winget
+Mixed Reality Portal                                               MSIX\Microsoft.MixedReality.Portal_2000.21051.1282.0_x64__8wekyb3d8bbwe              2000.21051.1282.0                 
+MongoDB 8.3.4 2008R2Plus SSL (64 bit)                              MongoDB.Server                                                                       8.3.4               9.0.8         winget
+MySQL Workbench 8.0 CE                                             Oracle.MySQLWorkbench                                                                < 26.10.0.1         26.10.0.1     winget
+Nelogica ProfitUltra                                               ARP\User\X64\Profit                                                                  5.0.3.192                         
+Node.js                                                            OpenJS.NodeJS.24                                                                     24.13.1             24.22.3       winget
+Notas Autoadesivas da Microsoft                                    MSIX\Microsoft.MicrosoftStickyNotes_6.1.4.0_x64__8wekyb3d8bbwe                       6.1.4.0                           
+Notepad++ (64-bit x64)                                             Notepad++.Notepad++                                                                  8.9.7               8.9.9.1       winget
+Notion 7.26.0                                                      Notion.Notion                                                                        7.26.0              7.44.1        winget
+Obter Ajuda                                                        MSIX\Microsoft.GetHelp_10.2409.41132.0_x64__8wekyb3d8bbwe                            10.2409.41132.0                   
+OfficePushNotificationsUtility                                     MSIX\Microsoft.OfficePushNotificationUtility_16.0.20430.20146_neutral__8wekyb3d8bbwe 16.0.20430.20146                  
+OneNote for Windows 10                                             MSIX\Microsoft.Office.OneNote_16001.14326.22594.0_x64__8wekyb3d8bbwe                 16001.14326.22594.0               
+Oracle VirtualBox 7.2.12                                           Oracle.VirtualBox                                                                    7.2.12              7.2.22        winget
+Pacote de Experi├¬ncia Local em Portugu├¬s (Brasil)                  MSIX\Microsoft.LanguageExperiencePackpt-BR_19041.80.279.0_neutral__8wekyb3d8bbwe     19041.80.279.0                    
+Paint 3D                                                           MSIX\Microsoft.MSPaint_6.2410.13017.0_x64__8wekyb3d8bbwe                             6.2410.13017.0                    
+Pessoas Microsoft                                                  MSIX\Microsoft.People_10.2202.100.0_x64__8wekyb3d8bbwe                               10.2202.100.0                     
+PostgreSQL 18                                                      PostgreSQL.PostgreSQL.18                                                             18.4-2              18.7-2        winget
+Postman x64 12.20.0                                                Postman.Postman                                                                      12.20.0             12.39.1       winget
+PowerShell                                                         Microsoft.PowerShell                                                                 7.7.0.0                           winget
+PyCharm Community Edition 2025.2.6.1                               JetBrains.PyCharm.Community                                                          2025.2.6.1                        winget
+Python 3.14.6 (64-bit)                                             Python.Python.3.14                                                                   3.14.6              3.14.10       winget
+Python Launcher                                                    Python.Launcher                                                                      < 3.14.7            3.15.2        winget
+Realtek High Definition Audio Driver                               ARP\Machine\X86\{F132AF7F-7BCA-4EDE-8A7C-958108FE7DBC}                               6.0.9273.1                        
+Rel├│gio do Windows                                                 MSIX\Microsoft.WindowsAlarms_11.2607.20.0_x64__8wekyb3d8bbwe                         11.2607.20.0                      
+Reprodutor Multim├¡dia do Windows                                   MSIX\Microsoft.ZuneMusic_11.2609.11.0_x64__8wekyb3d8bbwe                             11.2609.11.0                      
+Solitaire & Casual Games                                           MSIX\Microsoft.MicrosoftSolitaireCollection_4.27.9181.0_x64__8wekyb3d8bbwe           4.27.9181.0                       
+StarUML 7.0.0                                                      MKLabs.StarUML                                                                       7.0.0                             winget
+Subsistema do Windows para Linux                                   Microsoft.WSL                                                                        2.7.10.0            3.0.5         winget
+Ubuntu                                                             Canonical.Ubuntu                                                                     2604.1.75.0                       winget
+Ubuntu on Windows                                                  MSIX\CanonicalGroupLimited.UbuntuonWindows_2004.2022.1.0_x64__79rhkp1fndgsc          2004.2022.1.0                     
+Update for x64-based Windows Systems (KB5001716)                   ARP\Machine\X64\{B8D93870-98D1-4980-AFCA-E26563CDFB79}                               8.94.0.0                          
+Vincular ao Celular                                                MSIX\Microsoft.YourPhone_1.25072.81.0_x64__8wekyb3d8bbwe                             1.25072.81.0                      
+Visual Studio Community 2026                                       Microsoft.VisualStudio.Community                                                     18.8.0              18.12.1       winget
+Visualizador 3D                                                    MSIX\Microsoft.Microsoft3DViewer_7.2602.8012.0_x64__8wekyb3d8bbwe                    7.2602.8012.0                     
+vs_CoreEditorFonts                                                 ARP\Machine\X86\{1851460E-0E63-4117-B5BA-25A2F045801B}                               17.7.40001                        
+Windows Advanced Settings                                          MSIX\Microsoft.Windows.DevHome_0.2100.858.0_x64__8wekyb3d8bbwe                       0.2100.858.0                      
+Windows Package Manager Source (winget) V2                         MSIX\Microsoft.Winget.Source_2026.1130.2025.22_neutral__8wekyb3d8bbwe                2026.1130.2025.22                 
+Windows Package Manager Source (winget-font) V2                    MSIX\Microsoft.Winget.Fonts.Source_2025.1016.311.49_neutral__8wekyb3d8bbwe           2025.1016.311.49                  
+Windows Subsystem for Linux Update                                 ARP\Machine\X64\{36EF257E-21D5-44F7-8451-07923A8C465E}                               5.10.16                           
+WindowsAppRuntime.1.2                                              Microsoft.WindowsAppRuntime.1.2                                                      1.2.5                             winget
+WindowsAppRuntime.1.2                                              Microsoft.WindowsAppRuntime.1.2                                                      1.2.5                             winget
+WindowsAppRuntime.1.5                                              Microsoft.WindowsAppRuntime.1.5                                                      1.5.9                             winget
+WindowsAppRuntime.1.5                                              Microsoft.WindowsAppRuntime.1.5                                                      1.5.9                             winget
+WindowsAppRuntime.1.6                                              Microsoft.WindowsAppRuntime.1.6                                                      1.6.9                             winget
+WindowsAppRuntime.1.6                                              Microsoft.WindowsAppRuntime.1.6                                                      1.6.9                             winget
+WindowsAppRuntime.1.7                                              Microsoft.WindowsAppRuntime.1.7                                                      1.7.9                             winget
+WindowsAppRuntime.1.7                                              Microsoft.WindowsAppRuntime.1.7                                                      1.7.9                             winget
+WindowsAppRuntime.1.7                                              Microsoft.WindowsAppRuntime.1.7                                                      1.7.8                             winget
+WindowsAppRuntime.1.7                                              Microsoft.WindowsAppRuntime.1.7                                                      1.7.8                             winget
+WindowsAppRuntime.1.7                                              Microsoft.WindowsAppRuntime.1.7                                                      1.7.7                             winget
+WindowsAppRuntime.1.7                                              Microsoft.WindowsAppRuntime.1.7                                                      1.7.7                             winget
+WindowsAppRuntime.1.7                                              Microsoft.WindowsAppRuntime.1.7                                                      1.7.6                             winget
+WindowsAppRuntime.1.7                                              Microsoft.WindowsAppRuntime.1.7                                                      1.7.5                             winget
+WindowsAppRuntime.1.8                                              Microsoft.WindowsAppRuntime.1.8                                                      1.8.12                            winget
+WindowsAppRuntime.1.8                                              Microsoft.WindowsAppRuntime.1.8                                                      1.8.12                            winget
+WindowsAppRuntime.1.8                                              Microsoft.WindowsAppRuntime.1.8                                                      < 1.8.12                          winget
+WindowsAppRuntime.1.8                                              Microsoft.WindowsAppRuntime.1.8                                                      1.8.9                             winget
+WindowsAppRuntime.2                                                Microsoft.WindowsAppRuntime.2                                                        2.5.1.0             2.7.0         winget
+WindowsAppRuntime.2                                                Microsoft.WindowsAppRuntime.2                                                        2.5.1.0                           winget
+WinRAR 7.23 (64-bit)                                               RARLab.WinRAR                                                                        7.23.0                            winget
+Wireshark 4.6.7 x64                                                WiresharkFoundation.Wireshark                                                        4.6.7               4.6.10        winget
+XAMPP                                                              ARP\Machine\X64\xampp                                                                8.2.12-0                          
+Xbox Game Bar Plugin                                               MSIX\Microsoft.XboxGameOverlay_1.54.4001.0_x64__8wekyb3d8bbwe                        1.54.4001.0                       
+Xbox Game Speech Window                                            MSIX\Microsoft.XboxSpeechToTextOverlay_1.21.13002.0_x64__8wekyb3d8bbwe               1.21.13002.0                      
+Xbox Identity Provider                                             MSIX\Microsoft.XboxIdentityProvider_12.130.16001.0_x64__8wekyb3d8bbwe                12.130.16001.0                    

@@ -1,0 +1,1 @@
+winget list | Out-File "C:\Users\Micro\Documents\projetos_teste\Astro-Rocket\docs\programas-instalados.txt" -Encoding utf8

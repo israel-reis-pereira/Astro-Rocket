@@ -1,0 +1,2296 @@
+---
+import PageLayout from '@/layouts/PageLayout.astro';
+// Form Components
+import Button from '@/components/ui/form/Button/Button.astro';
+import Input from '@/components/ui/form/Input/Input.astro';
+import Textarea from '@/components/ui/form/Textarea/Textarea.astro';
+import Select from '@/components/ui/form/Select/Select.astro';
+import Checkbox from '@/components/ui/form/Checkbox/Checkbox.astro';
+import Radio from '@/components/ui/form/Radio/Radio.astro';
+import Switch from '@/components/ui/form/Switch/Switch.astro';
+// Data Display Components
+import Card from '@/components/ui/data-display/Card/Card.astro';
+import ProofTile from '@/components/ui/data-display/ProofTile/ProofTile.astro';
+import Badge from '@/components/ui/data-display/Badge/Badge.astro';
+import Avatar from '@/components/ui/data-display/Avatar/Avatar.astro';
+import AvatarGroup from '@/components/ui/data-display/AvatarGroup/AvatarGroup.astro';
+import Table from '@/components/ui/data-display/Table/Table.astro';
+import Pagination from '@/components/ui/data-display/Pagination/Pagination.astro';
+import Progress from '@/components/ui/data-display/Progress/Progress.astro';
+import Skeleton from '@/components/ui/data-display/Skeleton/Skeleton.astro';
+// Feedback Components
+import Alert from '@/components/ui/feedback/Alert/Alert.astro';
+import { ToastDemo } from '@/components/ui/feedback/Toast';
+import Tooltip from '@/components/ui/feedback/Tooltip/Tooltip.astro';
+// Overlay Components
+import Dialog from '@/components/ui/overlay/Dialog/Dialog.astro';
+import Dropdown from '@/components/ui/overlay/Dropdown/Dropdown.astro';
+import Tabs from '@/components/ui/overlay/Tabs/Tabs.astro';
+import VerticalTabs from '@/components/ui/overlay/VerticalTabs/VerticalTabs.astro';
+import Accordion from '@/components/ui/overlay/Accordion/Accordion.astro';
+// Layout Components
+import Separator from '@/components/ui/layout/Separator/Separator.astro';
+// Primitives
+import Icon from '@/components/ui/primitives/Icon/Icon.astro';
+// Marketing Components
+import CTA from '@/components/ui/marketing/CTA/CTA.astro';
+import SocialProof from '@/components/ui/marketing/SocialProof/SocialProof.astro';
+// Other Components
+import { Hero } from '@/components/hero';
+import Header from '@/components/layout/Header.astro';
+import Footer from '@/components/layout/Footer.astro';
+import SearchInput from '@/components/patterns/SearchInput.astro';
+import NewsletterForm from '@/components/patterns/NewsletterForm.astro';
+import PasswordInput from '@/components/patterns/PasswordInput.astro';
+import StatCard from '@/components/patterns/StatCard.astro';
+import EmptyState from '@/components/patterns/EmptyState.astro';
+import YouTube from '@/components/patterns/YouTube.astro';
+// Landing Components
+import StackMarquee from '@/components/landing/StackMarquee.astro';
+---
+
+<PageLayout
+  title="Biblioteca de Componentes UI Astro"
+  description="Todos os componentes do Astro Rocket em uma única página: botões, formulários, diálogos, navegação e exibição de dados, cada um funcional e pronto para copiar."
+  footerBackground="secondary"
+>
+
+  <!-- Hero Section -->
+  <Hero layout="split" size="lg">
+    <Badge slot="badge" variant="brand" pill>44 componentes de produção</Badge>
+
+    <h1 slot="title">
+      Biblioteca de <span class="text-brand-500">Componentes</span>
+    </h1>
+
+    <p slot="description">
+      Primitivos de UI prontos para produção, construídos com acessibilidade e desempenho em mente.
+      Copie, cole e personalize para combinar com a sua marca.
+    </p>
+
+    <Fragment slot="actions">
+      <Button href="#hero" class="hero-btn-brand">
+        Explorar Componentes
+        <Icon name="arrow-right" size="sm" />
+      </Button>
+      <Button href="https://github.com/hansmartensdev/Astro-Rocket" target="_blank" class="hero-btn-learn">
+        <Icon name="github" size="sm" />
+        Ver Código-Fonte
+      </Button>
+    </Fragment>
+  </Hero>
+
+
+
+  <!-- Components Showcase -->
+  <div class="mx-auto max-w-6xl px-6 py-20 space-y-32">
+
+    <!-- Hero Section -->
+    <section id="hero" class="scroll-mt-32 flex flex-col gap-10">
+      <div class="flex items-start gap-5">
+        <div class="flex items-center justify-center w-12 h-12 rounded-xl bg-brand-500/10 text-brand-500 shrink-0">
+          <Icon name="star" size="lg" />
+        </div>
+        <div>
+          <h2 class="font-display text-2xl font-bold text-foreground">Hero</h2>
+          <p class="text-foreground-muted mt-1">Seções de destaque flexíveis com múltiplos layouts, planos de fundo e injeção de conteúdo baseada em slots.</p>
+        </div>
+      </div>
+
+      <div class="space-y-6">
+        <!-- Hero - Split Layout -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Layout Dividido</span>
+            <span class="showcase-hint">Duas colunas com slot lateral</span>
+          </div>
+          <div class="showcase-content !p-0 overflow-hidden rounded-b-xl">
+            <Hero layout="split" size="md" class="!pt-12 !pb-12">
+              <Badge slot="badge" variant="brand" pill>Novo lançamento</Badge>
+
+              <h2 slot="title">
+                Construa mais rápido com <span class="text-brand-500">Astro Rocket</span>
+              </h2>
+
+              <p slot="description">
+                Tema inicial Astro 7 para construir qualquer coisa.
+              </p>
+
+              <Fragment slot="actions">
+                <Button size="sm">Começar</Button>
+                <Button size="sm" variant="outline">Saiba Mais</Button>
+              </Fragment>
+
+              <div slot="aside" class="bg-background-secondary border border-border rounded-lg p-6 text-center">
+                <Icon name="code" size="lg" class="text-brand-500 mx-auto mb-2" />
+                <p class="text-sm text-foreground-muted">Slot de conteúdo lateral</p>
+              </div>
+
+              <SocialProof
+                class="mt-[var(--space-stack-lg)]"
+                text="Confiado por desenvolvedores"
+                avatars={[
+                  '/demo/avatars/1.svg',
+                  '/demo/avatars/2.svg',
+                  '/demo/avatars/3.svg',
+                ]}
+              />
+            </Hero>
+          </div>
+        </div>
+
+        <!-- Hero - Centered Layout -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Layout Centralizado</span>
+            <span class="showcase-hint">Coluna única, alinhada ao centro</span>
+          </div>
+          <div class="showcase-content !p-0 overflow-hidden rounded-b-xl">
+            <Hero layout="centered" size="md" class="!pt-12 !pb-12">
+              <Badge slot="badge" variant="brand" pill>Sobre nós</Badge>
+
+              <h2 slot="title">
+                Estamos em uma <span class="text-brand-500">missão</span>
+              </h2>
+
+              <p slot="description">
+                Construindo as ferramentas que os desenvolvedores adoram usar. Nossa equipe é dedicada a criar experiências excepcionais.
+              </p>
+
+              <Fragment slot="actions">
+                <Button size="sm">Conheça a Equipe</Button>
+                <Button size="sm" variant="ghost">Nossa História</Button>
+              </Fragment>
+            </Hero>
+          </div>
+        </div>
+
+        <!-- Stack Marquee (double row) -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Letreiro de Stack</span>
+            <span class="showcase-hint">Duas linhas de cards rolando em direções opostas — alimentadas por src/content/stack, com tema claro e escuro</span>
+          </div>
+          <div class="showcase-content !p-0 overflow-hidden rounded-b-xl">
+            <div class="w-full py-[var(--space-stack-lg)]">
+              <StackMarquee />
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Backgrounds Grid -->
+        <div class="grid gap-6 lg:grid-cols-2">
+          <!-- Secondary Background -->
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Fundo Secundário</span>
+            </div>
+            <div class="showcase-content !p-0 overflow-hidden rounded-b-xl">
+              <Hero layout="split" size="sm" class="!pt-8 !pb-8 bg-surface-secondary">
+                <h2 slot="title">Fundo Secundário</h2>
+                <p slot="description">Elevação sutil em relação ao fundo padrão.</p>
+              </Hero>
+            </div>
+          </div>
+
+          <!-- Gradient Background -->
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Fundo Gradiente</span>
+            </div>
+            <div class="showcase-content !p-0 overflow-hidden rounded-b-xl">
+              <Hero layout="split" size="sm" class="!pt-8 !pb-8 bg-gradient-to-br from-background via-background to-background-secondary">
+                <h2 slot="title">Fundo Gradiente</h2>
+                <p slot="description">Efeito de transição suave em gradiente.</p>
+              </Hero>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inverted Background (Full Width) -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Fundo Invertido</span>
+            <span class="showcase-hint">Sempre escuro, independentemente do tema</span>
+          </div>
+          <div class="showcase-content !p-0 overflow-hidden rounded-b-xl">
+            <Hero layout="centered" size="sm" class="invert-section !pt-10 !pb-10 bg-background">
+              <h2 slot="title">
+                <span class="text-foreground">Modo escuro </span><span class="text-brand-400">sempre</span>
+              </h2>
+
+              <p slot="description" class="text-foreground-secondary">
+                Perfeito para CTAs e seções que precisam se destacar.
+              </p>
+
+              <Fragment slot="actions">
+                <Button size="sm">Ação Principal</Button>
+                <Button size="sm" variant="outline">
+                  Secundária
+                </Button>
+              </Fragment>
+
+              <SocialProof
+                class="mt-[var(--space-stack-lg)]"
+                text="Junte-se a milhares de usuários"
+                avatars={[
+                  '/demo/avatars/4.svg',
+                  '/demo/avatars/5.svg',
+                  '/demo/avatars/6.svg',
+                ]}
+              />
+            </Hero>
+          </div>
+        </div>
+
+        <!-- Size Variations -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Variações de Tamanho</span>
+            <span class="showcase-hint">Opções de espaçamento sm, md, lg, xl</span>
+          </div>
+          <div class="showcase-content">
+            <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {(['sm', 'md', 'lg', 'xl'] as const).map((size) => (
+                <div class="border border-border rounded-lg overflow-hidden">
+                  <div class="bg-background-secondary px-3 py-1.5 border-b border-border">
+                    <span class="text-xs font-mono text-foreground-muted">size="{size}"</span>
+                  </div>
+                  <div class="bg-background text-center py-2">
+                    <span class="text-xs text-foreground-subtle">
+                      {size === 'sm' && 'Espaçamento compacto'}
+                      {size === 'md' && 'Espaçamento padrão'}
+                      {size === 'lg' && 'Espaçamento grande'}
+                      {size === 'xl' && 'Espaçamento extra grande'}
+                    </span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <!-- Props Reference -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Props Disponíveis</span>
+            <span class="showcase-hint">API simplificada (composição em primeiro lugar)</span>
+          </div>
+          <div class="showcase-content">
+            <div class="grid gap-4 sm:grid-cols-2 text-sm">
+              <div>
+                <h3 class="font-semibold text-foreground mb-2">Props</h3>
+                <ul class="space-y-1 text-foreground-muted">
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">layout</code> centered | split</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">size</code> sm | md | lg | xl</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">showGrid</code> boolean</li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="font-semibold text-foreground mb-2">Slots</h3>
+                <ul class="space-y-1 text-foreground-muted">
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">badge</code> Use o componente Badge</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">title</code> Use h1/h2 diretamente</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">description</code> Use p diretamente</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">actions</code> Botões de CTA</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">aside</code> Conteúdo lateral (apenas split)</li>
+                </ul>
+              </div>
+            </div>
+            <p class="text-xs text-foreground-subtle mt-4">
+              <strong>Planos de fundo:</strong> Use classes CSS para fundos personalizados (ex.: <code class="bg-secondary px-1 rounded">class="bg-surface-invert"</code>)
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Layout Section (Header & Footer) -->
+    <section id="layout" class="scroll-mt-32 flex flex-col gap-10">
+      <div class="flex items-start gap-5">
+        <div class="flex items-center justify-center w-12 h-12 rounded-xl bg-brand-500/10 text-brand-500 shrink-0">
+          <Icon name="layout" size="lg" />
+        </div>
+        <div>
+          <h2 class="font-display text-2xl font-bold text-foreground">Layout</h2>
+          <p class="text-foreground-muted mt-1">Componentes Header e Footer para uma estrutura de página consistente. Baseado em variantes com personalização completa via design tokens.</p>
+        </div>
+      </div>
+
+      <div class="space-y-6">
+        <!-- Header Default Layout -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Layout Padrão</span>
+            <span class="showcase-hint">Logo à esquerda, navegação + ações à direita</span>
+          </div>
+          <div class="showcase-content !p-0 overflow-hidden rounded-b-xl">
+            <Header
+              position="static"
+              showMobileMenu={false}
+              showCta
+              cta={{ label: 'Começar', href: '#' }}
+              nav={[{ label: 'Recursos', href: '#' }, { label: 'Preços', href: '#' }, { label: 'Docs', href: '#' }, { label: 'Blog', href: '#' }]}
+              actions={[{ icon: 'github', href: '#', label: 'GitHub', iconOnly: true }]}
+            />
+          </div>
+        </div>
+
+        <!-- Minimal Layout -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Layout Minimalista</span>
+            <span class="showcase-hint">Apenas logo + CTA, sem navegação</span>
+          </div>
+          <div class="showcase-content !p-0 overflow-hidden rounded-b-xl">
+            <Header
+              layout="minimal"
+              position="static"
+              showMobileMenu={false}
+              showCta
+              cta={{ label: 'Entrar', href: '#' }}
+            />
+          </div>
+        </div>
+
+        <!-- Nav-only (no actions) -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Apenas Navegação</span>
+            <span class="showcase-hint">Sem CTA, sem ações, apenas navegação</span>
+          </div>
+          <div class="showcase-content !p-0 overflow-hidden rounded-b-xl">
+            <Header
+              position="static"
+              showMobileMenu={false}
+              showThemeToggle={false}
+              showCta={false}
+              nav={[{ label: 'Início', href: '#' }, { label: 'Sobre', href: '#' }, { label: 'Serviços', href: '#' }, { label: 'Contato', href: '#' }]}
+            />
+          </div>
+        </div>
+
+        <!-- Header Size Variants -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Variantes de Tamanho</span>
+            <span class="showcase-hint">sm (48px), md (56px), lg (64px)</span>
+          </div>
+          <div class="showcase-content !p-0 overflow-hidden rounded-b-xl">
+            <div class="divide-y divide-border">
+              {(['sm', 'md', 'lg'] as const).map((size) => (
+                <div>
+                  <div class="bg-background-secondary/50 px-4 py-2 border-b border-border flex items-center justify-between">
+                    <span class="text-xs font-mono text-foreground-muted">size="{size}"</span>
+                    <span class="text-xs text-foreground-subtle">
+                      {size === 'sm' && 'h-12 (48px) — compacto'}
+                      {size === 'md' && 'h-14 (56px) — padrão'}
+                      {size === 'lg' && 'h-16 (64px) — espaçoso'}
+                    </span>
+                  </div>
+                  <Header
+                    position="static"
+                    size={size}
+                    showMobileMenu={false}
+                    nav={[{ label: 'Recursos', href: '#' }, { label: 'Preços', href: '#' }, { label: 'Docs', href: '#' }]}
+                    showCta
+                    cta={{ label: 'Começar', href: '#' }}
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <!-- Header Background Variants -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Variantes de Fundo</span>
+            <span class="showcase-hint">default, solid, transparent</span>
+          </div>
+          <div class="showcase-content !p-0 overflow-hidden rounded-b-xl">
+            <div class="divide-y divide-border">
+              <!-- Default with blur -->
+              <div class="relative">
+                <div class="absolute inset-0 bg-gradient-to-r from-brand-100 to-brand-200 dark:from-brand-900/30 dark:to-brand-800/30"></div>
+                <div class="relative">
+                  <div class="bg-background/80 backdrop-blur-sm px-4 py-2 border-b border-border">
+                    <span class="text-xs font-mono text-foreground-muted">variant="default"</span>
+                    <span class="text-xs text-foreground-subtle ml-2">— desfoque de fundo + transparência</span>
+                  </div>
+                  <Header position="static" size="sm" variant="default" showMobileMenu={false} nav={[{ label: 'Início', href: '#' }, { label: 'Sobre', href: '#' }]} />
+                </div>
+              </div>
+              <!-- Solid -->
+              <div>
+                <div class="bg-background-secondary/50 px-4 py-2 border-b border-border">
+                  <span class="text-xs font-mono text-foreground-muted">variant="solid"</span>
+                  <span class="text-xs text-foreground-subtle ml-2">— fundo opaco</span>
+                </div>
+                <Header position="static" size="sm" variant="solid" showMobileMenu={false} nav={[{ label: 'Início', href: '#' }, { label: 'Sobre', href: '#' }]} />
+              </div>
+              <!-- Transparent on light image -->
+              <div class="relative overflow-hidden">
+                <div
+                  class="absolute inset-0 bg-cover bg-center grayscale brightness-150 opacity-60"
+                  style="background-image: url('/demo/banner-light.svg');"
+                ></div>
+                <div class="absolute inset-0 bg-white/20"></div>
+                <div class="relative">
+                  <div class="bg-white/60 backdrop-blur-sm px-4 py-2 border-b border-black/10">
+                    <span class="text-xs font-mono text-black/70">variant="transparent"</span>
+                    <span class="text-xs text-black/50 ml-2">— fundo claro, texto escuro</span>
+                  </div>
+                  <Header
+                    position="static"
+                    size="md"
+                    variant="transparent"
+                    showMobileMenu={false}
+                    showCta
+                    cta={{ label: 'Explorar', href: '#' }}
+                    nav={[{ label: 'Início', href: '#' }, { label: 'Galeria', href: '#' }, { label: 'Contato', href: '#' }]}
+                  />
+                </div>
+              </div>
+              <!-- Transparent on dark (inverted colors) -->
+              <div
+                class="relative bg-cover bg-center"
+                style="background-image: url('/demo/banner-dark.svg');"
+              >
+                <div class="absolute inset-0 bg-black/40"></div>
+                <div class="relative">
+                  <div class="bg-black/30 backdrop-blur-sm px-4 py-2 border-b border-white/10">
+                    <span class="text-xs font-mono text-white/90">variant="transparent" colorScheme="invert"</span>
+                    <span class="text-xs text-white/70 ml-2">— para fundos escuros</span>
+                  </div>
+                  <Header
+                    position="static"
+                    size="md"
+                    variant="transparent"
+                    colorScheme="invert"
+                    showMobileMenu={false}
+                    showCta
+                    cta={{ label: 'Explorar', href: '#' }}
+                    nav={[{ label: 'Início', href: '#' }, { label: 'Galeria', href: '#' }, { label: 'Contato', href: '#' }]}
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- Header Props Reference -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Props do Header</span>
+            <span class="showcase-hint">Referência completa da API</span>
+          </div>
+          <div class="showcase-content">
+            <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 text-sm">
+              <div>
+                <h3 class="font-semibold text-foreground mb-2">Layout e Posição</h3>
+                <ul class="space-y-1 text-foreground-muted">
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">layout</code> default | centered | minimal</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">position</code> fixed | sticky | static</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">size</code> sm | md | lg</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">variant</code> default | solid | transparent</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">colorScheme</code> default | invert</li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="font-semibold text-foreground mb-2">Navegação</h3>
+                <ul class="space-y-1 text-foreground-muted">
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">nav</code> NavItem[] (substitui rotas)</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">extraNav</code> NavItem[] (adiciona às rotas)</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">showActiveState</code> boolean</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">showMobileMenu</code> boolean</li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="font-semibold text-foreground mb-2">Ações</h3>
+                <ul class="space-y-1 text-foreground-muted">
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">showCta</code> boolean</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">cta</code> {'{ label, href }'}</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">actions</code> HeaderAction[]</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">showThemeToggle</code> boolean</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer Component -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Footer - Layout Simples</span>
+            <span class="showcase-hint">Linha única com logo, navegação e redes sociais opcionais</span>
+          </div>
+          <div class="showcase-content !p-0 overflow-hidden rounded-b-xl">
+            <Footer
+              layout="simple"
+              background="secondary"
+              showCopyright={false}
+              socialLinks={[
+                { platform: 'github', href: '#' },
+                { platform: 'twitter', href: '#' },
+              ]}
+            />
+          </div>
+        </div>
+
+        <!-- Footer Minimal Layout -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Layout Minimalista</span>
+            <span class="showcase-hint">Apenas direitos autorais — perfeito para sites simples</span>
+          </div>
+          <div class="showcase-content !p-0 overflow-hidden rounded-b-xl">
+            <Footer
+              layout="minimal"
+              copyright="© {year} {siteName}"
+            />
+          </div>
+        </div>
+
+        <!-- Footer Stacked Layout -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Layout Empilhado</span>
+            <span class="showcase-hint">Empilhado verticalmente e centralizado — ótimo para landing pages</span>
+          </div>
+          <div class="showcase-content !p-0 overflow-hidden rounded-b-xl">
+            <Footer
+              layout="stacked"
+              tagline="Construa mais rápido, publique com confiança"
+              socialLinks={[
+                { platform: 'github', href: '#' },
+                { platform: 'twitter', href: '#' },
+              ]}
+              legalLinks={[
+                { label: 'Privacidade', href: '#' },
+                { label: 'Termos', href: '#' },
+              ]}
+            />
+          </div>
+        </div>
+
+        <!-- Footer Columns Layout -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Layout em Colunas</span>
+            <span class="showcase-hint">Múltiplas colunas com grupos de links</span>
+          </div>
+          <div class="showcase-content !p-0 overflow-hidden rounded-b-xl">
+            <Footer
+              layout="columns"
+              columns={4}
+              tagline="Tema inicial Astro 7 para construir qualquer coisa"
+              socialLinks={[
+                { platform: 'github', href: '#' },
+                { platform: 'twitter', href: '#' },
+              ]}
+              linkGroups={[
+                {
+                  title: 'Produto',
+                  links: [
+                    { label: 'Recursos', href: '#' },
+                    { label: 'Preços', href: '#' },
+                    { label: 'Docs', href: '#' },
+                  ],
+                },
+                {
+                  title: 'Empresa',
+                  links: [
+                    { label: 'Sobre', href: '#' },
+                    { label: 'Blog', href: '#' },
+                    { label: 'Carreiras', href: '#' },
+                  ],
+                },
+                {
+                  title: 'Legal',
+                  links: [
+                    { label: 'Privacidade', href: '#' },
+                    { label: 'Termos', href: '#' },
+                  ],
+                },
+              ]}
+              legalLinks={[
+                { label: 'Política de Privacidade', href: '#' },
+                { label: 'Termos de Serviço', href: '#' },
+              ]}
+            />
+          </div>
+        </div>
+
+        <!--
+          Footer Columns Layout — large site
+
+          The same layout as above, arranged the way a medium or large site
+          uses it: a wide first column carrying a newsletter block, four link
+          groups beside it, and the social row moved down into the bottom bar.
+
+          Nothing here is a new component. `columns={2}` splits the row into
+          the wide column and the link area, and the four groups get their own
+          grid inside `slot="columns"` — that is what produces one wide column
+          beside four narrow ones rather than five equal ones. The `bottom`
+          slot is already `justify-between`, so the licence line and the icons
+          land at opposite ends of it.
+        -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Layout em Colunas — site grande</span>
+            <span class="showcase-hint">Bloco de newsletter, quatro grupos de links e linha de redes sociais na barra inferior</span>
+          </div>
+          <div class="showcase-content !p-0 overflow-hidden rounded-b-xl">
+            <Footer layout="columns" columns={2} hideLogo background="secondary">
+              <!--
+                One child spanning the whole row, holding its own asymmetric
+                grid. The layout's own grid is two equal halves, so capping the
+                signup block inside one of them leaves dead space rather than
+                giving the link groups room — the halves stay 50/50 whatever
+                the content does. Spanning it and splitting it here is the only
+                way to get a narrow signup column beside a wide link area, and
+                it is still slots and utility classes, with nothing changed in
+                the component.
+              -->
+              <div
+                slot="columns"
+                class="md:col-span-2 grid gap-y-[var(--space-stack-lg)] gap-x-12 md:grid-cols-[minmax(0,300px)_1fr] lg:grid-cols-[minmax(0,340px)_1fr]"
+              >
+                <NewsletterForm
+                  layout="stacked"
+                  size="sm"
+                  heading="Vamos manter contato"
+                  description="Receba novos componentes e lançamentos na sua caixa de entrada."
+                />
+
+                <!-- Four across only at `xl`. Below that each column falls
+                     under about 130px and labels like "Terms of Service" break
+                     across two lines. -->
+                <div class="grid grid-cols-2 xl:grid-cols-4 gap-y-[var(--space-stack-lg)] gap-x-8">
+                  {[
+                    {
+                      title: 'Produto',
+                      links: ['Recursos', 'Preços', 'Changelog', 'Roadmap', 'Status'],
+                    },
+                    {
+                      title: 'Recursos',
+                      links: ['Documentação', 'Componentes', 'Blog', 'Guias', 'Vitrine'],
+                    },
+                    {
+                      title: 'Empresa',
+                      links: ['Sobre', 'Carreiras', 'Parceiros', 'Imprensa'],
+                    },
+                    {
+                      title: 'Legal',
+                      links: ['Política de Privacidade', 'Termos de Serviço', 'Cookies'],
+                    },
+                  ].map((group) => (
+                    <div class="space-y-[var(--space-stack-md)]">
+                      <h3 class="font-semibold text-sm text-foreground">{group.title}</h3>
+                      <ul class="space-y-2">
+                        {group.links.map((label) => (
+                          <li>
+                            <a
+                              href="#"
+                              class="text-sm transition-colors text-foreground-muted hover:text-foreground"
+                            >
+                              {label}
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <Fragment slot="bottom">
+                <p class="text-sm text-foreground-muted">
+                  Licença MIT © 2026 &nbsp;·&nbsp; Astro Rocket
+                </p>
+                <div class="flex items-center gap-[var(--space-inline-lg)]">
+                  {['github', 'bluesky', 'linkedin', 'instagram', 'x-twitter'].map((platform) => (
+                    <a
+                      href="#"
+                      aria-label={platform}
+                      class="transition-colors text-foreground-muted hover:text-foreground"
+                    >
+                      <Icon name={platform} size="md" />
+                    </a>
+                  ))}
+                </div>
+              </Fragment>
+            </Footer>
+          </div>
+        </div>
+
+        <!-- Footer Props Reference -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Props do Footer</span>
+            <span class="showcase-hint">Referência completa da API</span>
+          </div>
+          <div class="showcase-content">
+            <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 text-sm">
+              <div>
+                <h3 class="font-semibold text-foreground mb-2">Layout</h3>
+                <ul class="space-y-1 text-foreground-muted">
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">layout</code> simple | columns | minimal | stacked | centered</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">columns</code> 2 | 3 | 4</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">background</code> default | secondary | invert</li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="font-semibold text-foreground mb-2">Conteúdo</h3>
+                <ul class="space-y-1 text-foreground-muted">
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">nav</code> NavItem[]</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">linkGroups</code> FooterLinkGroup[]</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">socialLinks</code> SocialLink[]</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">tagline</code> string</li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="font-semibold text-foreground mb-2">Direitos Autorais e Legal</h3>
+                <ul class="space-y-1 text-foreground-muted">
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">showCopyright</code> boolean</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">copyright</code> string (suporta {'{year}'}, {'{siteName}'})</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">legalLinks</code> LegalLink[]</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Design Tokens -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Design Tokens de Navegação</span>
+            <span class="showcase-hint">Personalize via propriedades personalizadas CSS</span>
+          </div>
+          <div class="showcase-content">
+            <div class="bg-background-secondary rounded-lg p-4 font-mono text-xs space-y-1 text-foreground-muted overflow-x-auto">
+              <p class="text-foreground-subtle">/* Personalize os estados dos links de navegação em global.css */</p>
+              <p>--nav-link-color: var(--foreground-muted);</p>
+              <p>--nav-link-hover-color: var(--foreground);</p>
+              <p>--nav-link-hover-bg: var(--secondary);</p>
+              <p>--nav-link-active-color: var(--foreground);</p>
+              <p>--nav-link-active-bg: var(--secondary);</p>
+              <p>--nav-link-active-font-weight: 600;</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA Default Variant -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">CTA - Variante Padrão</span>
+            <span class="showcase-hint">Fundo claro com título, descrição e botões de ação</span>
+          </div>
+          <div class="showcase-content !p-0 overflow-hidden rounded-b-xl">
+            <CTA variant="default" size="md" maxWidth="lg">
+              <h2 slot="heading">
+                Pare de configurar. <span class="text-brand-500">Comece a construir.</span>
+              </h2>
+              <p slot="description">
+                Junte-se aos desenvolvedores que criam sites mais rápidos e melhores com o Astro Rocket.
+              </p>
+              <Fragment slot="actions">
+                <Button size="lg">Começar</Button>
+                <Button variant="outline" size="lg">Saiba Mais</Button>
+              </Fragment>
+            </CTA>
+          </div>
+        </div>
+
+        <!-- CTA Invert Variant -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">CTA - Variante Invertida</span>
+            <span class="showcase-hint">Fundo escuro com esquema de cores invertido</span>
+          </div>
+          <div class="showcase-content !p-0 overflow-hidden rounded-b-xl">
+            <CTA variant="invert" size="md" maxWidth="md">
+              <h2 slot="heading">Pronto para construir?</h2>
+              <p slot="description">
+                Estes componentes são apenas o começo. Clone o Astro Rocket e comece a entregar mais rápido.
+              </p>
+              <Fragment slot="actions">
+                <Button>
+                  <Icon name="github" size="sm" />
+                  Clonar Repositório
+                </Button>
+                <Button variant="outline">Ler Documentação</Button>
+              </Fragment>
+            </CTA>
+          </div>
+        </div>
+
+        <!-- CTA Size Variants -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">CTA - Variantes de Tamanho</span>
+            <span class="showcase-hint">Opções de espaçamento sm, md, lg, xl</span>
+          </div>
+          <div class="showcase-content">
+            <div class="bg-background-secondary rounded-lg p-4 font-mono text-xs space-y-1 text-foreground-muted overflow-x-auto">
+              <p class="text-foreground-subtle">/* As variantes de tamanho controlam o espaçamento vertical */</p>
+              <p>sm: 'py-16 md:py-20'</p>
+              <p>md: 'py-20 md:py-24'</p>
+              <p>lg: 'py-24 md:py-32' (padrão)</p>
+              <p>xl: 'py-32 md:py-40'</p>
+              <p class="mt-2 text-foreground-subtle">/* As variantes MaxWidth controlam a largura do conteúdo */</p>
+              <p>sm: 'max-w-xl' | md: 'max-w-2xl' | lg: 'max-w-3xl' | xl: 'max-w-4xl'</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Buttons Section -->
+    <section id="buttons" class="scroll-mt-32 flex flex-col gap-10">
+      <div class="flex items-start gap-5">
+        <div class="flex items-center justify-center w-12 h-12 rounded-xl bg-brand-500/10 text-brand-500 shrink-0">
+          <Icon name="box" size="lg" />
+        </div>
+        <div>
+          <h2 class="font-display text-2xl font-bold text-foreground">Botões</h2>
+          <p class="text-foreground-muted mt-1">Elementos interativos para ações e navegação. Todas as variantes suportam ícones, estados de carregamento e acessibilidade completa.</p>
+        </div>
+      </div>
+
+      <div class="space-y-6">
+        <!-- Button Variants -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Variantes</span>
+            <span class="showcase-hint">6 estilos para diferentes contextos</span>
+          </div>
+          <div class="showcase-content">
+            <div class="flex flex-wrap items-center gap-3">
+              <Button variant="primary">Primário</Button>
+              <Button variant="secondary">Secundário</Button>
+              <Button variant="outline">Contorno</Button>
+              <Button variant="ghost">Fantasma</Button>
+              <Button variant="link">Link</Button>
+              <Button variant="destructive">Destrutivo</Button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Button Sizes -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Tamanhos</span>
+            <span class="showcase-hint">Escala responsiva</span>
+          </div>
+          <div class="showcase-content">
+            <div class="flex flex-wrap items-end gap-3">
+              <Button size="sm">Pequeno</Button>
+              <Button size="md">Médio</Button>
+              <Button size="lg">Grande</Button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Button States & Icons -->
+        <div class="grid gap-6 lg:grid-cols-2">
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Estados</span>
+            </div>
+            <div class="showcase-content">
+              <div class="flex flex-wrap items-center gap-3">
+                <Button>Padrão</Button>
+                <Button loading>Carregando</Button>
+                <Button disabled>Desabilitado</Button>
+                <!-- An icon-only button has no text to name it, so it needs an
+                     aria-label of its own — copy this pattern, not just the icon. -->
+                <Button icon aria-label="Adicionar item"><Icon name="plus" /></Button>
+              </div>
+            </div>
+          </div>
+
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Com Ícones</span>
+            </div>
+            <div class="showcase-content">
+              <div class="flex flex-wrap items-center gap-3">
+                <Button><Icon name="mail" size="sm" /> Enviar</Button>
+                <Button variant="outline"><Icon name="download" size="sm" /> Exportar</Button>
+                <Button variant="ghost"><Icon name="star" size="sm" /> Favoritar</Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Form Inputs Section -->
+    <section id="inputs" class="scroll-mt-32 flex flex-col gap-10">
+      <div class="flex items-start gap-5">
+        <div class="flex items-center justify-center w-12 h-12 rounded-xl bg-brand-500/10 text-brand-500 shrink-0">
+          <Icon name="terminal" size="lg" />
+        </div>
+        <div>
+          <h2 class="font-display text-2xl font-bold text-foreground">Campos de Formulário</h2>
+          <p class="text-foreground-muted mt-1">Campos de texto, seletores, caixas de seleção e mais. Construídos com validação nativa e suporte ARIA.</p>
+        </div>
+      </div>
+
+      <div class="space-y-6">
+        <div class="grid gap-6 lg:grid-cols-2">
+          <!-- Text Input -->
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Campo de Texto</span>
+              <span class="showcase-hint">Com rótulos e validação</span>
+            </div>
+            <div class="showcase-content space-y-5">
+              <Input label="Endereço de e-mail" type="email" placeholder="voce@exemplo.com" />
+              <Input label="Senha" type="password" placeholder="••••••••" hint="Deve ter pelo menos 8 caracteres" />
+              <Input label="Desabilitado" placeholder="Não é possível editar" disabled />
+            </div>
+          </div>
+
+          <!-- Input with Icons -->
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Campo com Ícones</span>
+              <span class="showcase-hint">Ícones à esquerda e à direita</span>
+            </div>
+            <div class="showcase-content space-y-5">
+              <Input label="Buscar" placeholder="Buscar..." leadingIcon="search" />
+              <Input label="E-mail" type="email" placeholder="voce@exemplo.com" leadingIcon="mail" />
+              <Input label="Site" placeholder="https://exemplo.com" leadingIcon="globe" trailingIcon="external-link" />
+            </div>
+          </div>
+
+          <!-- Textarea -->
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Área de Texto</span>
+              <span class="showcase-hint">Entrada de texto multilinha</span>
+            </div>
+            <div class="showcase-content">
+              <Textarea label="Mensagem" placeholder="Escreva sua mensagem aqui..." rows={5} hint="Suporta formatação Markdown" />
+            </div>
+          </div>
+
+          <!-- Select -->
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Seletor</span>
+              <span class="showcase-hint">Menu suspenso nativo</span>
+            </div>
+            <div class="showcase-content">
+              <Select label="País" options={[
+                { value: '', label: 'Selecione um país...' },
+                { value: 'br', label: 'Brasil' },
+                { value: 'us', label: 'Estados Unidos' },
+                { value: 'uk', label: 'Reino Unido' },
+                { value: 'ca', label: 'Canadá' },
+                { value: 'de', label: 'Alemanha' },
+                { value: 'fr', label: 'França' },
+              ]} />
+            </div>
+          </div>
+
+          <!-- Checkboxes -->
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Caixas de Seleção</span>
+              <span class="showcase-hint">Controles personalizados</span>
+            </div>
+            <div class="showcase-content space-y-4">
+              <Checkbox label="Eu concordo com os termos de serviço" />
+              <Checkbox label="Envie-me atualizações de produtos" checked />
+              <Checkbox label="Ativar notificações" description="Receba alertas para atualizações importantes" />
+              <Checkbox label="Caixa de seleção desabilitada" disabled />
+            </div>
+          </div>
+
+          <!-- Radio Buttons -->
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Botões de Rádio</span>
+              <span class="showcase-hint">Controles de seleção única</span>
+            </div>
+            <div class="showcase-content space-y-4">
+              <Radio name="notify-default" value="all" label="Todas as notificações" checked />
+              <Radio name="notify-default" value="important" label="Apenas importantes" description="Apenas atualizações críticas" />
+              <Radio name="notify-default" value="none" label="Nenhuma" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Radio Cards - Full width -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Seleção de Plano</span>
+            <span class="showcase-hint">Opções de rádio em estilo de card</span>
+          </div>
+          <div class="showcase-content">
+            <div class="grid gap-4 sm:grid-cols-3">
+              <Radio variant="card" name="plan-cards" value="free" label="Grátis" description="Recursos básicos para projetos pessoais" checked />
+              <Radio variant="card" name="plan-cards" value="pro" label="Pro" description="Ferramentas avançadas para profissionais" />
+              <Radio variant="card" name="plan-cards" value="team" label="Equipe" description="Recursos de colaboração para equipes" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Switch -->
+        <div class="grid gap-6 lg:grid-cols-2">
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Interruptor (Switch)</span>
+              <span class="showcase-hint">Estados de alternância ativado/desativado</span>
+            </div>
+            <div class="showcase-content space-y-5">
+              <Switch label="Notificações por e-mail" description="Receba alertas por e-mail para atualizações importantes" checked />
+              <Switch label="E-mails de marketing" description="Receba novidades de produtos e anúncios de recursos" />
+              <Switch label="Alertas por SMS" description="Receba mensagens de texto para eventos críticos" />
+            </div>
+          </div>
+
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Tamanhos e Estados do Switch</span>
+              <span class="showcase-hint">sm, md, lg + desabilitado</span>
+            </div>
+            <div class="showcase-content space-y-5">
+              <Switch size="sm" label="Switch pequeno" checked />
+              <Switch size="md" label="Switch médio (padrão)" checked />
+              <Switch size="lg" label="Switch grande" checked />
+              <Switch label="Desabilitado desligado" disabled />
+              <Switch label="Desabilitado ligado" disabled checked />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section id="feedback" class="scroll-mt-32 flex flex-col gap-10">
+      <div class="flex items-start gap-5">
+        <div class="flex items-center justify-center w-12 h-12 rounded-xl bg-brand-500/10 text-brand-500 shrink-0">
+          <Icon name="alert-circle" size="lg" />
+        </div>
+        <div>
+          <h2 class="font-display text-2xl font-bold text-foreground">Feedback</h2>
+          <p class="text-foreground-muted mt-1">Emblemas, alertas e indicadores de status para comunicar estados e orientar as ações do usuário.</p>
+        </div>
+      </div>
+
+      <div class="space-y-6">
+        <!-- Badges -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Emblemas (Badges)</span>
+            <span class="showcase-hint">Indicadores de status</span>
+          </div>
+          <div class="showcase-content">
+            <div class="flex flex-wrap items-center gap-3">
+              <Badge>Padrão</Badge>
+              <Badge variant="success">
+                <Icon name="check" size="xs" />
+                Sucesso
+              </Badge>
+              <Badge variant="warning">
+                <Icon name="alert-triangle" size="xs" />
+                Aviso
+              </Badge>
+              <Badge variant="info">
+                <Icon name="info" size="xs" />
+                Informação
+              </Badge>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alerts -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Alertas</span>
+            <span class="showcase-hint">Mensagens contextuais</span>
+          </div>
+          <div class="showcase-content space-y-4">
+            <Alert variant="info" title="Dica">
+              Use atalhos de teclado para navegar mais rápido. Pressione <kbd class="px-1.5 py-0.5 text-xs font-mono bg-background-secondary rounded border border-border">⌘K</kbd> para abrir a paleta de comandos.
+            </Alert>
+            <Alert variant="success" title="Implantação concluída">
+              Suas alterações já estão no ar em <span class="underline underline-offset-2">seu-app.vercel.app</span>
+            </Alert>
+            <Alert variant="warning" title="Aproximando-se do limite">
+              Você já usou 80% da sua cota mensal de API. Considere fazer upgrade do seu plano.
+            </Alert>
+            <Alert variant="error" title="Falha na compilação" dismissible>
+              Erro em <code class="text-xs font-mono">src/components/Button.tsx</code> — propriedade obrigatória "variant" ausente
+            </Alert>
+          </div>
+        </div>
+
+        <!-- Toast -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Notificações Toast</span>
+            <span class="showcase-hint">Clique nos botões para disparar os toasts</span>
+          </div>
+          <div class="showcase-content">
+            <ToastDemo client:load />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overlays Section -->
+    <section id="overlays" class="scroll-mt-32 flex flex-col gap-10">
+      <div class="flex items-start gap-5">
+        <div class="flex items-center justify-center w-12 h-12 rounded-xl bg-brand-500/10 text-brand-500 shrink-0">
+          <Icon name="layers" size="lg" />
+        </div>
+        <div>
+          <h2 class="font-display text-2xl font-bold text-foreground">Sobreposições</h2>
+          <p class="text-foreground-muted mt-1">Diálogos, menus suspensos, dicas de ferramentas e abas. Navegação completa por teclado e gerenciamento de foco.</p>
+        </div>
+      </div>
+
+      <div class="grid gap-6 lg:grid-cols-2">
+        <!-- Dialog -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Diálogo</span>
+            <span class="showcase-hint">Sobreposição modal</span>
+          </div>
+          <div class="showcase-content">
+            <Button onclick="openDialog('demo-dialog')">
+              <Icon name="external-link" size="sm" />
+              Abrir Diálogo
+            </Button>
+
+            <Dialog id="demo-dialog" title="Excluir projeto?" description="Esta ação não pode ser desfeita.">
+              <p class="text-foreground-muted text-sm">
+                Tem certeza de que deseja excluir <strong class="text-foreground">astro-rocket-demo</strong>? Todos os arquivos, implantações e dados de análise serão removidos permanentemente.
+              </p>
+              <div class="flex justify-end gap-3 pt-6">
+                <Button variant="outline" onclick="closeDialog('demo-dialog')">Cancelar</Button>
+                <Button variant="destructive" onclick="closeDialog('demo-dialog')">
+                  <Icon name="x" size="sm" />
+                  Excluir Projeto
+                </Button>
+              </div>
+            </Dialog>
+          </div>
+        </div>
+
+        <!-- Dropdown -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Menu Suspenso (Dropdown)</span>
+            <span class="showcase-hint">Menu de ações</span>
+          </div>
+          <div class="showcase-content">
+            <Dropdown
+              items={[
+                { label: 'Editar', href: '#', icon: 'edit' },
+                { label: 'Duplicar', href: '#', icon: 'copy' },
+                { label: 'Compartilhar', href: '#', icon: 'share' },
+                { separator: true, label: '' },
+                { label: 'Arquivar', href: '#', icon: 'archive' },
+                { label: 'Excluir', href: '#', disabled: true, icon: 'trash' },
+              ]}
+            >
+              <Button variant="outline" slot="trigger">
+                Ações
+                <Icon name="chevron-down" size="sm" />
+              </Button>
+            </Dropdown>
+          </div>
+        </div>
+
+        <!-- Tooltips -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Dicas de Ferramenta (Tooltips)</span>
+            <span class="showcase-hint">Dicas contextuais</span>
+          </div>
+          <div class="showcase-content">
+            <div class="flex flex-wrap items-center gap-4">
+              <Tooltip content="Dica no topo" position="top">
+                <Button variant="outline" size="sm">Topo</Button>
+              </Tooltip>
+              <Tooltip content="Dica embaixo" position="bottom">
+                <Button variant="outline" size="sm">Embaixo</Button>
+              </Tooltip>
+              <Tooltip content="Dica à esquerda" position="left">
+                <Button variant="outline" size="sm">Esquerda</Button>
+              </Tooltip>
+              <Tooltip content="Dica à direita" position="right">
+                <Button variant="outline" size="sm">Direita</Button>
+              </Tooltip>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tabs -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Abas</span>
+            <span class="showcase-hint">Organização de conteúdo</span>
+          </div>
+          <div class="showcase-content">
+            <Tabs
+              tabs={[
+                { id: 'overview', label: 'Visão Geral' },
+                { id: 'analytics', label: 'Análises' },
+                { id: 'settings', label: 'Configurações' },
+              ]}
+            >
+              <div data-tab-content="overview" class="text-sm text-foreground-muted">
+                <p>Visão geral do projeto com métricas principais e atividades recentes. As abas suportam navegação completa pelo teclado.</p>
+              </div>
+              <div data-tab-content="analytics" class="text-sm text-foreground-muted">
+                <p>Dados de análise com gráficos e insights de desempenho. Use as teclas de seta para navegar entre as abas.</p>
+              </div>
+              <div data-tab-content="settings" class="text-sm text-foreground-muted">
+                <p>Configure as opções do seu projeto. Use Home/End para ir para a primeira ou última aba.</p>
+              </div>
+            </Tabs>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Navigation Section -->
+    <section id="navigation" class="scroll-mt-32 flex flex-col gap-10">
+      <div class="flex items-start gap-5">
+        <div class="flex items-center justify-center w-12 h-12 rounded-xl bg-brand-500/10 text-brand-500 shrink-0">
+          <Icon name="menu" size="lg" />
+        </div>
+        <div>
+          <h2 class="font-display text-2xl font-bold text-foreground">Navegação</h2>
+          <p class="text-foreground-muted mt-1">Abas verticais e padrões de navegação com comportamento responsivo para dispositivos móveis.</p>
+        </div>
+      </div>
+
+      <div class="space-y-6">
+        <!-- Vertical Tabs - Basic -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Abas Verticais</span>
+            <span class="showcase-hint">Responsivo: dropdown no celular, barra lateral no desktop</span>
+          </div>
+          <div class="showcase-content">
+            <VerticalTabs
+              tabs={[
+                { id: 'account', label: 'Conta', description: 'Gerencie seu perfil' },
+                { id: 'security', label: 'Segurança', description: 'Senha e configurações 2FA' },
+                { id: 'notifications', label: 'Notificações', description: 'Preferências de e-mail e push' },
+              ]}
+            >
+              <div data-tab-content="account" class="text-sm text-foreground-muted">
+                <p class="mb-2"><strong class="text-foreground">Configurações da Conta</strong></p>
+                <p>Atualize as informações do seu perfil, endereço de e-mail e dados pessoais. As alterações são salvas automaticamente.</p>
+              </div>
+              <div data-tab-content="security" class="text-sm text-foreground-muted">
+                <p class="mb-2"><strong class="text-foreground">Configurações de Segurança</strong></p>
+                <p>Configure os requisitos de senha, ative a autenticação em dois fatores e gerencie sessões ativas.</p>
+              </div>
+              <div data-tab-content="notifications" class="text-sm text-foreground-muted">
+                <p class="mb-2"><strong class="text-foreground">Preferências de Notificação</strong></p>
+                <p>Escolha quais notificações você recebe por e-mail, push ou no aplicativo. Você também pode definir horários silenciosos.</p>
+              </div>
+            </VerticalTabs>
+          </div>
+        </div>
+
+        <!-- Vertical Tabs - With Icons -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Com Ícones</span>
+            <span class="showcase-hint">Hierarquia visual aprimorada</span>
+          </div>
+          <div class="showcase-content">
+            <VerticalTabs
+              tabs={[
+                { id: 'overview', label: 'Visão Geral', description: 'Resumo do projeto', icon: 'layout' },
+                { id: 'analytics', label: 'Análises', description: 'Tráfego e insights', icon: 'zap' },
+                { id: 'settings', label: 'Configurações', description: 'Configuração', icon: 'settings' },
+              ]}
+            >
+              <div data-tab-content="overview" class="text-sm text-foreground-muted">
+                <div class="grid gap-4 sm:grid-cols-3">
+                  <Card variant="solid" padding="sm">
+                    <p class="text-xs text-foreground-subtle uppercase tracking-wider">Visualizações Totais</p>
+                    <p class="text-2xl font-bold text-foreground mt-1">24.521</p>
+                  </Card>
+                  <Card variant="solid" padding="sm">
+                    <p class="text-xs text-foreground-subtle uppercase tracking-wider">Tempo Médio</p>
+                    <p class="text-2xl font-bold text-foreground mt-1">3m 42s</p>
+                  </Card>
+                  <Card variant="solid" padding="sm">
+                    <p class="text-xs text-foreground-subtle uppercase tracking-wider">Taxa de Rejeição</p>
+                    <p class="text-2xl font-bold text-foreground mt-1">32,4%</p>
+                  </Card>
+                </div>
+              </div>
+              <div data-tab-content="analytics" class="text-sm text-foreground-muted">
+                <p>Análises detalhadas com gráficos, fontes de tráfego e insights de comportamento do usuário. Dados em tempo real atualizados a cada minuto.</p>
+              </div>
+              <div data-tab-content="settings" class="text-sm text-foreground-muted">
+                <p>Configure as opções do projeto, incluindo domínio, permissões de equipe e preferências de implantação.</p>
+              </div>
+            </VerticalTabs>
+          </div>
+        </div>
+
+        <!-- Vertical Tabs - Bottom Sheet Variant -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Gaveta Inferior (Mobile)</span>
+            <span class="showcase-hint">UX móvel alternativa com mobileVariant="sheet"</span>
+          </div>
+          <div class="showcase-content">
+            <VerticalTabs
+              mobileVariant="sheet"
+              tabs={[
+                { id: 'general', label: 'Geral', description: 'Preferências básicas', icon: 'settings' },
+                { id: 'privacy', label: 'Privacidade', description: 'Dados e permissões', icon: 'shield' },
+                { id: 'billing', label: 'Faturamento', description: 'Métodos de pagamento', icon: 'wallet' },
+              ]}
+            >
+              <div data-tab-content="general" class="text-sm text-foreground-muted">
+                <p class="mb-2"><strong class="text-foreground">Configurações Gerais</strong></p>
+                <p>Configure suas preferências básicas, incluindo idioma, fuso horário e opções de exibição. As alterações são salvas automaticamente.</p>
+              </div>
+              <div data-tab-content="privacy" class="text-sm text-foreground-muted">
+                <p class="mb-2"><strong class="text-foreground">Controles de Privacidade</strong></p>
+                <p>Gerencie o compartilhamento de dados, acesso de terceiros e preferências de comunicação. Sua privacidade é importante para nós.</p>
+              </div>
+              <div data-tab-content="billing" class="text-sm text-foreground-muted">
+                <p class="mb-2"><strong class="text-foreground">Informações de Faturamento</strong></p>
+                <p>Visualize faturas, atualize métodos de pagamento e gerencie seu plano de assinatura. Todos os pagamentos são processados com segurança.</p>
+              </div>
+            </VerticalTabs>
+          </div>
+        </div>
+
+        <!-- Props Reference -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Props Disponíveis</span>
+            <span class="showcase-hint">API do VerticalTabs</span>
+          </div>
+          <div class="showcase-content">
+            <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 text-sm">
+              <div>
+                <h3 class="font-semibold text-foreground mb-2">Props Principais</h3>
+                <ul class="space-y-1 text-foreground-muted">
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">tabs</code> Tab[] (obrigatório)</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">defaultValue</code> string</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">mobileVariant</code> 'dropdown' | 'sheet'</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">class</code> string</li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="font-semibold text-foreground mb-2">Interface Tab</h3>
+                <ul class="space-y-1 text-foreground-muted">
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">id</code> string (obrigatório)</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">label</code> string (obrigatório)</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">description</code> string</li>
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">icon</code> string (nome do Icon)</li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="font-semibold text-foreground mb-2">Painéis de Conteúdo</h3>
+                <ul class="space-y-1 text-foreground-muted">
+                  <li><code class="text-xs bg-secondary px-1.5 py-0.5 rounded">data-tab-content</code></li>
+                  <li class="text-xs">Corresponda ao id da aba para cada painel</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Paginação</span>
+            <span class="showcase-hint">Navegação de páginas com reticências</span>
+          </div>
+          <div class="showcase-content space-y-6">
+            <div>
+              <p class="text-xs text-foreground-muted mb-3 font-mono">Página 1 de 10</p>
+              <Pagination currentPage={1} totalPages={10} />
+            </div>
+            <div>
+              <p class="text-xs text-foreground-muted mb-3 font-mono">Página 5 de 10</p>
+              <Pagination currentPage={5} totalPages={10} />
+            </div>
+            <div>
+              <p class="text-xs text-foreground-muted mb-3 font-mono">Página 10 de 10</p>
+              <Pagination currentPage={10} totalPages={10} />
+            </div>
+          </div>
+        </div>
+
+        <div class="grid gap-6 lg:grid-cols-2">
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Poucas Páginas</span>
+              <span class="showcase-hint">Sem necessidade de reticências</span>
+            </div>
+            <div class="showcase-content">
+              <Pagination currentPage={2} totalPages={4} />
+            </div>
+          </div>
+
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Variantes de Tamanho</span>
+              <span class="showcase-hint">sm, md, lg</span>
+            </div>
+            <div class="showcase-content space-y-4">
+              <Pagination currentPage={3} totalPages={8} size="sm" />
+              <Pagination currentPage={3} totalPages={8} size="md" />
+              <Pagination currentPage={3} totalPages={8} size="lg" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Data Display Section -->
+    <section id="data" class="scroll-mt-32 flex flex-col gap-10">
+      <div class="flex items-start gap-5">
+        <div class="flex items-center justify-center w-12 h-12 rounded-xl bg-brand-500/10 text-brand-500 shrink-0">
+          <Icon name="layout" size="lg" />
+        </div>
+        <div>
+          <h2 class="font-display text-2xl font-bold text-foreground">Exibição de Dados</h2>
+          <p class="text-foreground-muted mt-1">Cards, avatares e ícones para apresentar conteúdo e informações do usuário.</p>
+        </div>
+      </div>
+
+      <div class="space-y-6">
+        <!-- Card Variants -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Variantes de Card</span>
+            <span class="showcase-hint">5 estilos visuais</span>
+          </div>
+          <div class="showcase-content">
+            <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+              <Card variant="default" padding="sm">
+                <p class="text-sm font-medium text-foreground">Padrão</p>
+                <p class="text-xs text-foreground-muted mt-1">Card com borda padrão</p>
+              </Card>
+              <Card variant="solid" padding="sm">
+                <p class="text-sm font-medium text-foreground">Sólido</p>
+                <p class="text-xs text-foreground-muted mt-1">Fundo preenchido</p>
+              </Card>
+              <Card variant="outline" padding="sm">
+                <p class="text-sm font-medium text-foreground">Contorno</p>
+                <p class="text-xs text-foreground-muted mt-1">Borda espessa, sem preenchimento</p>
+              </Card>
+              <Card variant="ghost" padding="sm">
+                <p class="text-sm font-medium text-foreground">Fantasma</p>
+                <p class="text-xs text-foreground-muted mt-1">Contêiner transparente</p>
+              </Card>
+              <Card variant="elevated" padding="sm">
+                <p class="text-sm font-medium text-foreground">Elevado</p>
+                <p class="text-xs text-foreground-muted mt-1">Com sombra de profundidade</p>
+              </Card>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cards with Icon -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Cards com Ícones</span>
+            <span class="showcase-hint">Componha seu próprio layout com ícone, título e descrição</span>
+          </div>
+          <div class="showcase-content">
+            <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              <Card hover>
+                <div class="flex items-start gap-4">
+                  <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-500/20 to-brand-500/5 flex items-center justify-center text-brand-500 shrink-0">
+                    <Icon name="zap" size="md" />
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <h3 class="text-base font-semibold text-foreground">Desempenho</h3>
+                    <p class="text-xs text-foreground-subtle mt-0.5 font-medium">100/100 no Lighthouse</p>
+                  </div>
+                </div>
+                <p class="text-sm text-foreground-muted leading-relaxed mt-4">
+                  Zero JavaScript por padrão. Arquitetura de ilhas com hidratação seletiva para velocidade máxima.
+                </p>
+              </Card>
+
+              <Card hover>
+                <div class="flex items-start gap-4">
+                  <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-500/20 to-brand-500/5 flex items-center justify-center text-brand-500 shrink-0">
+                    <Icon name="shield" size="md" />
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <h3 class="text-base font-semibold text-foreground">Tipagem Segura</h3>
+                    <p class="text-xs text-foreground-subtle mt-0.5 font-medium">TypeScript Completo</p>
+                  </div>
+                </div>
+                <p class="text-sm text-foreground-muted leading-relaxed mt-4">
+                  Tipos estritos em todo o código com preenchimento automático na IDE e verificação de erros em tempo de compilação.
+                </p>
+              </Card>
+
+              <Card hover>
+                <div class="flex items-start gap-4">
+                  <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-500/20 to-brand-500/5 flex items-center justify-center text-brand-500 shrink-0">
+                    <Icon name="globe" size="md" />
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <h3 class="text-base font-semibold text-foreground">Pronto para i18n</h3>
+                    <p class="text-xs text-foreground-subtle mt-0.5 font-medium">Multilíngue</p>
+                  </div>
+                </div>
+                <p class="text-sm text-foreground-muted leading-relaxed mt-4">
+                  Sistema de tradução integrado com URLs amigáveis para SEO e detecção automática de idioma.
+                </p>
+              </Card>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proof Tiles -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Blocos de Prova (Proof Tiles)</span>
+            <span class="showcase-hint">Blocos centralizados para fatos, recursos e etapas de processo</span>
+          </div>
+          <div class="showcase-content">
+            <div class="flex flex-col gap-5">
+              <!-- Feature tiles: icon, title, description -->
+              <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                <ProofTile icon="layout" title="Projetado">
+                  Cada peça fala a mesma linguagem de design, para que tudo o que você construir fique harmônico.
+                </ProofTile>
+                <ProofTile icon="zap" title="Rápido">
+                  Zero JavaScript por padrão. As páginas abrem instantaneamente, em qualquer dispositivo.
+                </ProofTile>
+                <ProofTile icon="shield-check" title="Acessível">
+                  Navegação por teclado, estados de foco e marcação semântica integrados desde o início.
+                </ProofTile>
+              </div>
+              <!-- Compact proof tiles: icon and one bold line -->
+              <div class="grid grid-cols-2 gap-5 lg:grid-cols-4">
+                <ProofTile size="sm" icon="star" title="Amado no GitHub" />
+                <ProofTile size="sm" icon="award" title="Listado oficialmente" href="#data" />
+                <ProofTile size="sm" icon="users" title="Construído de forma aberta" />
+                <ProofTile size="sm" icon="rocket" title="Comprovado em produção" />
+              </div>
+              <!-- Numbered step tiles: process walkthroughs -->
+              <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                <ProofTile number="1" title="Primeiro contato">
+                  Envie uma mensagem e agende uma primeira conversa.
+                </ProofTile>
+                <ProofTile number="2" title="Proposta">
+                  Um documento claro: escopo, prazo e preço.
+                </ProofTile>
+                <ProofTile number="3" title="Design e construção">
+                  Acompanhe o progresso em um link de homologação.
+                </ProofTile>
+                <ProofTile number="4" title="Lançamento">
+                  No ar no seu próprio domínio, em seu nome.
+                </ProofTile>
+              </div>
+              <p class="text-xs text-foreground-subtle">
+                <code class="rounded bg-secondary px-1.5 py-0.5 text-xs">&lt;ProofTile icon="zap" title="Rápido"&gt;Descrição&lt;/ProofTile&gt;</code>
+                {' '}— use <code class="rounded bg-secondary px-1.5 py-0.5 text-xs">size="sm"</code> para blocos compactos,{' '}
+                <code class="rounded bg-secondary px-1.5 py-0.5 text-xs">number</code> para etapas e{' '}
+                <code class="rounded bg-secondary px-1.5 py-0.5 text-xs">href</code> para transformar um bloco em link.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Simple Cards -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Cards Simples</span>
+            <span class="showcase-hint">Apenas título e descrição</span>
+          </div>
+          <div class="showcase-content">
+            <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              <Card hover>
+                <h3 class="text-base font-semibold text-foreground">Primeiros Passos</h3>
+                <p class="text-sm text-foreground-muted leading-relaxed mt-2">
+                  Guia de configuração rápida para colocar seu projeto em execução em minutos.
+                </p>
+              </Card>
+
+              <Card hover>
+                <h3 class="text-base font-semibold text-foreground">Documentação</h3>
+                <p class="text-sm text-foreground-muted leading-relaxed mt-2">
+                  Referência completa da API e exemplos de uso.
+                </p>
+              </Card>
+
+              <Card hover>
+                <h3 class="text-base font-semibold text-foreground">Comunidade</h3>
+                <p class="text-sm text-foreground-muted leading-relaxed mt-2">
+                  Entre no nosso servidor do Discord e conecte-se com outros desenvolvedores.
+                </p>
+              </Card>
+            </div>
+          </div>
+        </div>
+
+        <!-- Custom Content Cards -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Layouts Personalizados</span>
+            <span class="showcase-hint">Estatísticas, perfis, ações</span>
+          </div>
+          <div class="showcase-content">
+            <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              <!-- Stats Card -->
+              <Card>
+                <div class="text-center">
+                  <p class="text-xs font-medium text-foreground-subtle uppercase tracking-wider">Receita Total</p>
+                  <p class="text-3xl font-bold text-foreground mt-1">R$ 45.231</p>
+                  <p class="text-xs text-success-strong mt-2 flex items-center justify-center gap-1">
+                    <Icon name="arrow-right" size="xs" class="rotate-[-45deg]" />
+                    +12,5% em relação ao mês passado
+                  </p>
+                </div>
+              </Card>
+
+              <!-- User Profile Card -->
+              <Card>
+                <div class="flex items-center gap-4">
+                  <Avatar size="lg" src="/demo/avatars/7.svg" alt="Sarah Chen" />
+                  <div class="flex-1 min-w-0">
+                    <h3 class="text-sm font-semibold text-foreground">Sarah Chen</h3>
+                    <p class="text-xs text-foreground-muted">Designer de Produto</p>
+                    <div class="flex items-center gap-2 mt-2">
+                      <Badge variant="success" class="text-[10px] px-1.5 py-0.5">Pro</Badge>
+                      <span class="text-xs text-foreground-subtle">São Paulo, SP</span>
+                    </div>
+                  </div>
+                </div>
+              </Card>
+
+              <!-- Action Card -->
+              <Card>
+                <div class="flex items-start justify-between gap-4">
+                  <div>
+                    <h3 class="text-sm font-semibold text-foreground">astro-rocket-app</h3>
+                    <p class="text-xs text-foreground-muted mt-0.5">Implantação em produção</p>
+                  </div>
+                  <Badge variant="success">Ativo</Badge>
+                </div>
+                <div class="flex items-center gap-2 mt-4 pt-4 border-t border-border">
+                  <Button size="sm" variant="outline" class="flex-1">
+                    <Icon name="eye" size="xs" />
+                    Visualizar
+                  </Button>
+                  <Button size="sm" variant="outline" class="flex-1">
+                    <Icon name="settings" size="xs" />
+                    Configurações
+                  </Button>
+                </div>
+              </Card>
+            </div>
+          </div>
+        </div>
+
+        <!-- Avatars -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Avatares</span>
+            <span class="showcase-hint">Representações de usuários</span>
+          </div>
+          <div class="showcase-content">
+            <div class="flex flex-wrap items-end gap-4">
+              <div class="text-center">
+                <Avatar size="xs" alt="João Silva" />
+                <span class="text-xs text-foreground-muted mt-2 block">xs</span>
+              </div>
+              <div class="text-center">
+                <Avatar size="sm" alt="Mariana Costa" />
+                <span class="text-xs text-foreground-muted mt-2 block">sm</span>
+              </div>
+              <div class="text-center">
+                <Avatar size="md" alt="Alex Santos" />
+                <span class="text-xs text-foreground-muted mt-2 block">md</span>
+              </div>
+              <div class="text-center">
+                <Avatar size="lg" alt="Samira Oliveira" />
+                <span class="text-xs text-foreground-muted mt-2 block">lg</span>
+              </div>
+              <div class="text-center">
+                <Avatar size="xl" alt="Carlos Lima" />
+                <span class="text-xs text-foreground-muted mt-2 block">xl</span>
+              </div>
+              <div class="pl-4 border-l border-border">
+                <div class="flex -space-x-3">
+                  <Avatar size="md" src="/demo/avatars/1.svg" alt="Usuário 1" class="ring-2 ring-background" />
+                  <Avatar size="md" src="/demo/avatars/2.svg" alt="Usuário 2" class="ring-2 ring-background" />
+                  <Avatar size="md" src="/demo/avatars/3.svg" alt="Usuário 3" class="ring-2 ring-background" />
+                  <div class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-xs font-medium ring-2 ring-background">+5</div>
+                </div>
+                <span class="text-xs text-foreground-muted mt-2 block">Empilhados</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Icons -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Ícones</span>
+            <span class="showcase-hint">Conjunto de ícones Lucide — 24 incluídos</span>
+          </div>
+          <div class="showcase-content">
+            <div class="grid grid-cols-6 sm:grid-cols-8 md:grid-cols-10 lg:grid-cols-12 gap-2">
+              {['menu', 'x', 'chevron-down', 'arrow-right', 'search', 'plus', 'check', 'mail', 'phone', 'github', 'twitter', 'linkedin', 'sun', 'moon', 'zap', 'globe', 'shield', 'code', 'heart', 'star', 'alert-circle', 'check-circle', 'info', 'loader'].map((icon) => (
+                <Tooltip content={icon} position="top">
+                  <div class="flex items-center justify-center w-10 h-10 rounded-lg border border-border bg-background hover:bg-secondary hover:border-border-strong transition-all cursor-pointer group">
+                    <Icon name={icon} size="md" class="text-foreground-muted group-hover:text-foreground transition-colors" />
+                  </div>
+                </Tooltip>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <!-- Separator -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Separador</span>
+            <span class="showcase-hint">Horizontal, vertical e com rótulos</span>
+          </div>
+          <div class="showcase-content space-y-6">
+            <div>
+              <p class="text-sm text-foreground-muted mb-3">Horizontal (padrão)</p>
+              <Separator />
+            </div>
+            <div>
+              <p class="text-sm text-foreground-muted mb-3">Com rótulo</p>
+              <Separator label="OU" />
+            </div>
+            <div>
+              <p class="text-sm text-foreground-muted mb-3">Com texto no rótulo</p>
+              <Separator label="Continuar com" />
+            </div>
+            <div>
+              <p class="text-sm text-foreground-muted mb-3">Vertical (em contêiner flex)</p>
+              <div class="flex items-center gap-4 h-8">
+                <span class="text-sm text-foreground-muted">Item 1</span>
+                <Separator orientation="vertical" />
+                <span class="text-sm text-foreground-muted">Item 2</span>
+                <Separator orientation="vertical" />
+                <span class="text-sm text-foreground-muted">Item 3</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Table -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Tabela</span>
+            <span class="showcase-hint">Tabela de dados estilizada com destaque ao passar o mouse e listras</span>
+          </div>
+          <div class="showcase-content">
+            <Table
+              columns={[
+                { key: 'name', label: 'Nome' },
+                { key: 'email', label: 'E-mail' },
+                { key: 'role', label: 'Função' },
+                { key: 'status', label: 'Status', align: 'center' },
+              ]}
+              rows={[
+                { name: 'Sarah Chen', email: 'sarah@exemplo.com', role: 'Admin', status: 'Ativo' },
+                { name: 'Alex Johnson', email: 'alex@exemplo.com', role: 'Editor', status: 'Ativo' },
+                { name: 'Sam Wilson', email: 'sam@exemplo.com', role: 'Visualizador', status: 'Inativo' },
+              ]}
+            />
+          </div>
+        </div>
+
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Tabela Listrada e Compacta</span>
+            <span class="showcase-hint">Linhas alternadas com espaçamento reduzido</span>
+          </div>
+          <div class="showcase-content">
+            <Table
+              striped
+              compact
+              columns={[
+                { key: 'id', label: 'ID', align: 'center' },
+                { key: 'product', label: 'Produto' },
+                { key: 'price', label: 'Preço', align: 'right' },
+                { key: 'stock', label: 'Estoque', align: 'right' },
+              ]}
+              rows={[
+                { id: '001', product: 'Astro Rocket Pro', price: 'R$ 49', stock: '120' },
+                { id: '002', product: 'Astro Rocket Equipe', price: 'R$ 99', stock: '85' },
+                { id: '003', product: 'Astro Rocket Corporativo', price: 'R$ 249', stock: '42' },
+                { id: '004', product: 'Tema Astro Rocket', price: 'Grátis', stock: '∞' },
+              ]}
+            />
+          </div>
+        </div>
+
+        <!-- AvatarGroup -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Grupo de Avatares</span>
+            <span class="showcase-hint">Avatares empilhados com indicador de excedente</span>
+          </div>
+          <div class="showcase-content space-y-6">
+            <div>
+              <p class="text-xs text-foreground-muted mb-3 font-mono">max=4, 6 avatares</p>
+              <AvatarGroup
+                max={4}
+                avatars={[
+                  { src: '/demo/avatars/1.svg', alt: 'Usuário 1' },
+                  { src: '/demo/avatars/2.svg', alt: 'Usuário 2' },
+                  { src: '/demo/avatars/3.svg', alt: 'Usuário 3' },
+                  { src: '/demo/avatars/4.svg', alt: 'Usuário 4' },
+                  { src: '/demo/avatars/5.svg', alt: 'Usuário 5' },
+                  { src: '/demo/avatars/6.svg', alt: 'Usuário 6' },
+                ]}
+              />
+            </div>
+            <div class="flex flex-wrap items-end gap-8">
+              {(['xs', 'sm', 'md', 'lg'] as const).map((size) => (
+                <div>
+                  <p class="text-xs text-foreground-muted mb-2 font-mono">size="{size}"</p>
+                  <AvatarGroup
+                    size={size}
+                    max={3}
+                    avatars={[
+                      { src: '/demo/avatars/1.svg', alt: 'Usuário 1' },
+                      { src: '/demo/avatars/2.svg', alt: 'Usuário 2' },
+                      { src: '/demo/avatars/3.svg', alt: 'Usuário 3' },
+                      { src: '/demo/avatars/4.svg', alt: 'Usuário 4' },
+                    ]}
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Loading Section -->
+    <section id="loading" class="scroll-mt-32 flex flex-col gap-10">
+      <div class="flex items-start gap-5">
+        <div class="flex items-center justify-center w-12 h-12 rounded-xl bg-brand-500/10 text-brand-500 shrink-0">
+          <Icon name="loader" size="lg" />
+        </div>
+        <div>
+          <h2 class="font-display text-2xl font-bold text-foreground">Carregamento</h2>
+          <p class="text-foreground-muted mt-1">Carregadores de esqueleto (Skeleton) para desempenho percebido enquanto o conteúdo está sendo buscado.</p>
+        </div>
+      </div>
+
+      <div class="grid gap-6 lg:grid-cols-2">
+        <!-- Skeleton Variants -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Tipos de Esqueleto</span>
+            <span class="showcase-hint">Texto, circular, retangular</span>
+          </div>
+          <div class="showcase-content space-y-6">
+            <div class="flex items-center gap-4">
+              <Skeleton variant="circular" width="48px" height="48px" />
+              <div class="flex-1 space-y-2">
+                <Skeleton variant="text" width="140px" />
+                <Skeleton variant="text" width="100px" />
+              </div>
+            </div>
+            <Skeleton variant="default" height="120px" />
+          </div>
+        </div>
+
+        <!-- Card Loading -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Esqueleto de Card</span>
+            <span class="showcase-hint">Estado de carregamento composto</span>
+          </div>
+          <div class="showcase-content">
+            <div class="p-5 rounded-lg border border-border bg-background">
+              <div class="flex items-center gap-4 mb-5">
+                <Skeleton variant="circular" width="40px" height="40px" />
+                <div class="flex-1 space-y-2">
+                  <Skeleton variant="text" width="50%" />
+                  <Skeleton variant="text" width="30%" />
+                </div>
+              </div>
+              <Skeleton variant="default" height="80px" class="mb-4" />
+              <div class="flex gap-3">
+                <Skeleton variant="default" width="80px" height="36px" />
+                <Skeleton variant="default" width="80px" height="36px" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Progress Determinate -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Barra de Progresso</span>
+            <span class="showcase-hint">Indicadores de progresso determinado</span>
+          </div>
+          <div class="showcase-content space-y-5">
+            <div>
+              <p class="text-xs text-foreground-muted mb-2 font-mono">25% — padrão</p>
+              <Progress value={25} />
+            </div>
+            <div>
+              <p class="text-xs text-foreground-muted mb-2 font-mono">60% — marca</p>
+              <Progress value={60} variant="brand" />
+            </div>
+            <div>
+              <p class="text-xs text-foreground-muted mb-2 font-mono">90% — sucesso</p>
+              <Progress value={90} variant="success" />
+            </div>
+          </div>
+        </div>
+
+        <div class="grid gap-6 lg:grid-cols-2">
+          <!-- Color Variants -->
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Variantes de Cor</span>
+              <span class="showcase-hint">Todas as 5 em 70%</span>
+            </div>
+            <div class="showcase-content space-y-4">
+              <Progress value={70} variant="default" />
+              <Progress value={70} variant="brand" />
+              <Progress value={70} variant="success" />
+              <Progress value={70} variant="warning" />
+              <Progress value={70} variant="error" />
+            </div>
+          </div>
+
+          <!-- Sizes -->
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Variantes de Tamanho</span>
+              <span class="showcase-hint">sm, md, lg + indeterminado</span>
+            </div>
+            <div class="showcase-content space-y-5">
+              <div>
+                <p class="text-xs text-foreground-muted mb-2 font-mono">size="sm"</p>
+                <Progress value={50} size="sm" variant="brand" />
+              </div>
+              <div>
+                <p class="text-xs text-foreground-muted mb-2 font-mono">size="md"</p>
+                <Progress value={50} size="md" variant="brand" />
+              </div>
+              <div>
+                <p class="text-xs text-foreground-muted mb-2 font-mono">size="lg"</p>
+                <Progress value={50} size="lg" variant="brand" />
+              </div>
+              <div>
+                <p class="text-xs text-foreground-muted mb-2 font-mono">Indeterminado</p>
+                <Progress variant="brand" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Toggles Section -->
+    <section id="toggles" class="scroll-mt-32 flex flex-col gap-10">
+      <div class="flex items-start gap-5">
+        <div class="flex items-center justify-center w-12 h-12 rounded-xl bg-brand-500/10 text-brand-500 shrink-0">
+          <Icon name="toggle-left" size="lg" />
+        </div>
+        <div>
+          <h2 class="font-display text-2xl font-bold text-foreground">Alternadores (Toggles)</h2>
+          <p class="text-foreground-muted mt-1">Padrões de acordeão e conteúdo expansível com tags HTML nativas details/summary.</p>
+        </div>
+      </div>
+
+      <div class="space-y-6">
+        <!-- Accordion Default -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Acordeão - Padrão</span>
+            <span class="showcase-hint">Seções de perguntas frequentes recolhíveis</span>
+          </div>
+          <div class="showcase-content">
+            <Accordion
+              items={[
+                { title: 'O que é o Astro Rocket?', content: 'Astro Rocket é um tema inicial moderno para Astro construído com Tailwind CSS v4 e ilhas React. Sua biblioteca completa de componentes inclui tudo o que você precisa para criar sites bonitos e prontos para produção.' },
+                { title: 'É gratuito para usar?', content: 'Sim! O Astro Rocket é de código aberto e totalmente gratuito. Você pode usá-lo para projetos pessoais e comerciais sem restrições.' },
+                { title: 'Como personalizo o tema?', content: 'O Astro Rocket usa propriedades personalizadas CSS (design tokens) para estilização. Edite os arquivos de tokens em src/styles/tokens/ para personalizar cores, espaçamento, tipografia e muito mais.' },
+              ]}
+            />
+          </div>
+        </div>
+
+        <div class="grid gap-6 lg:grid-cols-2">
+          <!-- Accordion Card Variant -->
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Variante Card</span>
+              <span class="showcase-hint">Com um item aberto por padrão</span>
+            </div>
+            <div class="showcase-content">
+              <Accordion
+                variant="card"
+                items={[
+                  { title: 'Primeiros Passos', content: 'Execute o comando CLI de scaffolding para criar um novo projeto. Personalize com flags como --demo, --components e --i18n.', defaultOpen: true },
+                  { title: 'Implantação', content: 'Implante na Vercel, Netlify ou qualquer hospedagem estática. O resultado da compilação é otimizado para desempenho desde o início.' },
+                  { title: 'Suporte', content: 'Participe das nossas discussões no GitHub ou abra uma issue para bugs e solicitações de recursos.' },
+                ]}
+              />
+            </div>
+          </div>
+
+          <!-- Accordion Exclusive -->
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Modo Exclusivo</span>
+              <span class="showcase-hint">Apenas um item aberto por vez</span>
+            </div>
+            <div class="showcase-content">
+              <Accordion
+                exclusive
+                items={[
+                  { title: 'Plano Grátis', content: 'Perfeito para projetos pessoais e aprendizado. Inclui todos os componentes principais e modelos básicos.' },
+                  { title: 'Plano Pro', content: 'Componentes avançados, modelos premium, suporte prioritário e licença comercial.' },
+                  { title: 'Corporativo', content: 'Desenvolvimento personalizado, suporte dedicado, garantias de SLA e workshops de treinamento para equipes.' },
+                ]}
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Patterns Section -->
+    <section id="patterns" class="scroll-mt-32 flex flex-col gap-10">
+      <div class="flex items-start gap-5">
+        <div class="flex items-center justify-center w-12 h-12 rounded-xl bg-brand-500/10 text-brand-500 shrink-0">
+          <Icon name="layers" size="lg" />
+        </div>
+        <div>
+          <h2 class="font-display text-2xl font-bold text-foreground">Padrões</h2>
+          <p class="text-foreground-muted mt-1">Padrões de componentes pré-compostos para necessidades comuns de UI — busca, senhas, estatísticas, estados vazios e vídeos incorporados.</p>
+        </div>
+      </div>
+
+      <div class="space-y-6">
+        <!-- SearchInput -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Campo de Busca</span>
+            <span class="showcase-hint">Campo com ícone de busca, vários tamanhos</span>
+          </div>
+          <div class="showcase-content space-y-5">
+            <SearchInput size="sm" placeholder="Buscar arquivos..." />
+            <SearchInput placeholder="Buscar componentes..." />
+            <SearchInput size="lg" placeholder="Buscar na documentação..." />
+          </div>
+        </div>
+
+        <!-- NewsletterForm -->
+        <div class="grid gap-6 lg:grid-cols-2">
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Formulário de Newsletter</span>
+              <span class="showcase-hint">Lado a lado a partir de sm</span>
+            </div>
+            <div class="showcase-content">
+              <NewsletterForm
+                heading="Inscreva-se na newsletter"
+                description="Receba as últimas postagens na sua caixa de entrada."
+                note="Sem spam. Cancele a inscrição com um clique."
+              />
+            </div>
+          </div>
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Formulário de Newsletter — empilhado</span>
+              <span class="showcase-hint">Para colunas estreitas e rodapés</span>
+            </div>
+            <div class="showcase-content">
+              <NewsletterForm layout="stacked" size="sm" />
+            </div>
+          </div>
+        </div>
+
+        <!-- PasswordInput -->
+        <div class="grid gap-6 lg:grid-cols-2">
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Campo de Senha</span>
+              <span class="showcase-hint">Com alternador mostrar/ocultar</span>
+            </div>
+            <div class="showcase-content space-y-5">
+              <PasswordInput label="Senha" hint="Deve ter pelo menos 8 caracteres" />
+              <PasswordInput label="Confirmar Senha" placeholder="Digite a senha novamente" />
+            </div>
+          </div>
+
+          <div class="component-showcase">
+            <div class="showcase-header">
+              <span class="showcase-label">Tamanhos de Senha</span>
+              <span class="showcase-hint">sm, md, lg</span>
+            </div>
+            <div class="showcase-content space-y-5">
+              <PasswordInput size="sm" label="Pequeno" />
+              <PasswordInput size="md" label="Médio (padrão)" />
+              <PasswordInput size="lg" label="Grande" />
+            </div>
+          </div>
+        </div>
+
+        <!-- StatCard -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Cards de Estatística</span>
+            <span class="showcase-hint">Exibição de métricas com indicadores de tendência</span>
+          </div>
+          <div class="showcase-content">
+            <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              <StatCard label="Receita Total" value="R$ 45.231" trend="up" trendText="+12,5% em relação ao mês passado" icon="trending-up" />
+              <StatCard label="Usuários Ativos" value="2.338" trend="up" trendText="+8,2% em relação à semana passada" icon="users" />
+              <StatCard label="Taxa de Rejeição" value="24,3%" trend="down" trendText="-3,1% em relação ao mês passado" icon="trending-down" />
+              <StatCard label="Sessão Média" value="3m 42s" trend="neutral" trendText="Sem alteração" icon="loader" />
+            </div>
+          </div>
+        </div>
+
+        <!-- EmptyState -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Estado Vazio</span>
+            <span class="showcase-hint">Espaço reservado para visualizações sem dados</span>
+          </div>
+          <div class="showcase-content">
+            <div class="grid gap-6 lg:grid-cols-2">
+              <EmptyState
+                icon="inbox"
+                title="Nenhuma mensagem ainda"
+                description="Quando você receber mensagens, elas aparecerão aqui. Inicie uma conversa para começar."
+                actionLabel="Nova Mensagem"
+                actionHref="#"
+              />
+              <EmptyState
+                icon="search"
+                title="Nenhum resultado encontrado"
+                description="Tente ajustar sua busca ou filtros para encontrar o que você está procurando."
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- YouTube -->
+        <div class="component-showcase">
+          <div class="showcase-header">
+            <span class="showcase-label">Incorporação do YouTube</span>
+            <span class="showcase-hint">Fachada clique-para-reproduzir — zero bytes do YouTube até o leitor pressionar play</span>
+          </div>
+          <div class="showcase-content">
+            <div class="mx-auto max-w-2xl">
+              <YouTube id="QONgJurkigk" title="NASA" />
+              <p class="mt-4 text-sm text-foreground-muted">
+                Incorpore um vídeo em qualquer postagem ou página MDX com
+                <code class="rounded bg-secondary px-1.5 py-0.5 text-xs">&lt;YouTube id="QONgJurkigk" title="…" /&gt;</code>
+                — a página envia apenas uma miniatura e o player carrega do domínio amigável à privacidade
+                <code class="rounded bg-secondary px-1.5 py-0.5 text-xs">youtube-nocookie.com</code> ao clicar.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- CTA Section -->
+  <CTA variant="invert" size="md" maxWidth="md">
+    <h2 slot="heading">Pronto para construir?</h2>
+    <p slot="description">
+      Estes componentes são apenas o começo. Clone o Astro Rocket e comece a entregar mais rápido.
+    </p>
+    <Fragment slot="actions">
+      <Button href="https://github.com/hansmartensdev/Astro-Rocket" target="_blank" class="hero-btn-brand">
+        <Icon name="github" size="sm" />
+        Clonar Repositório
+      </Button>
+      <Button variant="outline" href="/blog">
+        Ler Documentação
+      </Button>
+    </Fragment>
+  </CTA>
+
+</PageLayout>
+
+<style>
+  /* Showcase card styling */
+  .component-showcase {
+    border-radius: 0.75rem;
+    border: 1px solid var(--border);
+    background-color: var(--card);
+    overflow: visible;
+  }
+
+  .showcase-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 1.25rem;
+    border-bottom: 1px solid var(--border);
+    background-color: color-mix(in oklch, var(--background-secondary) 50%, transparent);
+    border-radius: 0.75rem 0.75rem 0 0;
+  }
+
+  .showcase-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--foreground-muted);
+  }
+
+  .showcase-hint {
+    font-size: 0.75rem;
+    color: var(--foreground-subtle);
+  }
+
+  .showcase-content {
+    padding: 1.25rem;
+    border-radius: 0 0 0.75rem 0.75rem;
+    background-color: var(--card);
+  }
+
+  /* Hide scrollbar but keep functionality */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Keyboard styling */
+  kbd {
+    font-family: var(--font-mono);
+  }
+
+</style>
